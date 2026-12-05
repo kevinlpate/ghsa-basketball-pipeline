@@ -1,4 +1,4 @@
-GHSA basketball data quality report  (raw fetched 2026-12-05T15:22+00:00 UTC)
+GHSA basketball data quality report  (raw fetched 2026-12-05T15:33+00:00 UTC)
 
 [girls 2024-2025] teams=430  played=5743 (state playoffs 246)  GHSA-vs-GHSA=4867  vs non-GHSA=630  neutral=804  site from explain/schedule/none = 4735/132/0  forfeits=22
 [girls 2025-2026] teams=427  played=5885 (state playoffs 242)  GHSA-vs-GHSA=4979  vs non-GHSA=664  neutral=841  site from explain/schedule/none = 4834/145/0  forfeits=66
