@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GHSA Basketball Ratings · WBHF Analytics</title>
+<meta name="description" content="Georgia high school boys and girls basketball ratings, résumé rankings, team profiles, projected PSR and game win probabilities from WBHF Analytics. Projections, not betting advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root {
+  --font-anthropic-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-anthropic-serif: "Source Serif 4", Georgia, serif;
+  --color-fg: #1d1f23; --color-fg-muted: #626770; --color-bg: #f6f5f2; --color-panel: #ffffff; --color-border-line: #e2e0da;
+  --color-ok: #1a7f37; --color-bad: #c0392b; --color-warn: #b7791f;
+  --cds-chart-1: #2f6fdd; --cds-chart-2: #d0742b; --cds-chart-3: #7a5cc2;
+  --cds-chart-muted: #c9ccd1; --cds-chart-grid: #ebe9e4; --cds-chart-axis: #c9c6be; --cds-chart-reference: #9aa0a8;
+  --cds-text-secondary: #626770; --cds-surface-popover: #ffffff; --cds-border: #dcd9d2; --cds-shadow-popover: 0 6px 20px rgba(0,0,0,.12);
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 20px; --cds-gap-xl: 32px;
+  --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 16px; --cds-pad-xl: 24px;
+  --cds-radius: 8px; --cds-font-size-caption: 12px; --cds-font-size-body: 14px; --cds-font-size-heading: 18px; --cds-font-size-title: 26px;
+  --cds-font-weight-medium: 600; --cds-dur-slow: .3s;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --color-fg: #e8e6e1; --color-fg-muted: #a0a4ab; --color-bg: #15171a; --color-panel: #1d2024; --color-border-line: #33373d;
+  --color-ok: #4cc06a; --color-bad: #ef6b5b; --color-warn: #e0a548;
+  --cds-chart-1: #6ea2f5; --cds-chart-2: #eb9a5c; --cds-chart-3: #a68cf0;
+  --cds-chart-muted: #4a4f57; --cds-chart-grid: #2a2e33; --cds-chart-axis: #474c53; --cds-chart-reference: #7d838b;
+  --cds-text-secondary: #a0a4ab; --cds-surface-popover: #24282d; --cds-border: #3a3f46; --cds-shadow-popover: 0 6px 20px rgba(0,0,0,.5); color-scheme: dark; } }
+html { -webkit-text-size-adjust: 100%; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: 14px; }
+.site-top { border-bottom: 1px solid var(--color-border-line); background: var(--color-panel); }
+.site-top .in, .site-main, .site-foot .in { max-width: 1240px; margin: 0 auto; padding: 12px 16px; box-sizing: border-box; }
+.site-top .in { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 16px; flex-wrap: wrap; }
+.site-top .brand { font-family: var(--font-anthropic-serif); font-weight: 600; font-size: 18px; }
+.site-top .asof { font-size: 12px; color: var(--color-fg-muted); }
+.site-main { padding-top: 20px; padding-bottom: 32px; }
+.site-foot { border-top: 1px solid var(--color-border-line); font-size: 12px; color: var(--color-fg-muted); }
+.site-foot a { color: inherit; }
+.dash-select { font: inherit; font-size: 14px; color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 6px; padding: 5px 8px; max-width: 100%; }
+.dash-skeleton { color: transparent !important; background: var(--cds-chart-grid); border-radius: 4px; }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="js/dash.js"></script>
+</head>
+<body>
+<header class="site-top"><div class="in"><span class="brand">WBHF Analytics · GHSA Basketball</span><span class="asof" id="site-asof">Updated twice a week</span></div></header>
+<main class="site-main" id="dash-root">
+{{PAGE}}
+</main>
+<footer class="site-foot"><div class="in">Projections, not betting advice. Ratings, résumé rankings and predictions are WBHF Analytics' own model, built from scores, schedules and Post Season Rankings published by the GHSA. Win probabilities above 99% are shown as &gt;99%.</div></footer>
+{{BOOT}}
+</body>
+</html>

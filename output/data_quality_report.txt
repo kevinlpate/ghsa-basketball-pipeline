@@ -1,0 +1,192 @@
+GHSA basketball data quality report  (raw fetched 2026-12-05T15:22+00:00 UTC)
+
+[girls 2024-2025] teams=430  played=5743 (state playoffs 246)  GHSA-vs-GHSA=4867  vs non-GHSA=630  neutral=804  site from explain/schedule/none = 4735/132/0  forfeits=22
+[girls 2025-2026] teams=427  played=5885 (state playoffs 242)  GHSA-vs-GHSA=4979  vs non-GHSA=664  neutral=841  site from explain/schedule/none = 4834/145/0  forfeits=66
+[girls 2026-2027] teams=426  played=970 (state playoffs 0)  GHSA-vs-GHSA=861  vs non-GHSA=109  neutral=194  site from explain/schedule/none = 0/861/0  forfeits=6
+[boys 2024-2025] teams=436  played=6105 (state playoffs 248)  GHSA-vs-GHSA=5031  vs non-GHSA=826  neutral=929  site from explain/schedule/none = 4869/162/0  forfeits=25
+[boys 2025-2026] teams=436  played=6216 (state playoffs 248)  GHSA-vs-GHSA=5129  vs non-GHSA=839  neutral=939  site from explain/schedule/none = 4973/156/0  forfeits=31
+[boys 2026-2027] teams=434  played=992 (state playoffs 0)  GHSA-vs-GHSA=834  vs non-GHSA=158  neutral=197  site from explain/schedule/none = 0/834/0  forfeits=4
+
+== missing_score: 280 total, 140 this season
+   boys 2026-2027 2026-11-07 Atlanta Classical vs Washington
+   boys 2026-2027 2026-11-07 Drew Charter School vs Cristo Rey
+   boys 2026-2027 2026-11-07 Mt. Zion, Jonesboro vs Stephenson
+   boys 2026-2027 2026-11-10 Echols County vs Grace Christian
+   boys 2026-2027 2026-11-13 M. L. King vs Stone Mountain
+   boys 2026-2027 2026-11-14 Habersham Central vs Rabun Gap
+   boys 2026-2027 2026-11-17 Atkinson County vs Pierce County
+   boys 2026-2027 2026-11-17 Atlanta Classical vs Heritage Prep
+   boys 2026-2027 2026-11-17 Chestatee vs Riverside Military Academy
+   boys 2026-2027 2026-11-17 Clarkston vs Stone Mountain
+   boys 2026-2027 2026-11-17 Galloway vs Furtah Prep
+   boys 2026-2027 2026-11-19 Allatoona vs Bowdon
+   boys 2026-2027 2026-11-19 Fellowship Christian vs Fulton Science Academy
+   boys 2026-2027 2026-11-20 Charlton County vs Pierce County
+   boys 2026-2027 2026-11-20 Clarkston vs North Springs
+   boys 2026-2027 2026-11-20 Hardaway vs Calvary Christian
+   boys 2026-2027 2026-11-20 Hiram vs Jackson
+   boys 2026-2027 2026-11-21 Lumpkin County vs The King's Academy
+   boys 2026-2027 2026-11-21 Savannah vs Greenforest Christian
+   boys 2026-2027 2026-11-21 Terrell County vs Westover
+   boys 2026-2027 2026-11-21 Towers vs Washington
+   boys 2026-2027 2026-11-23 Galloway vs Weber School
+   boys 2026-2027 2026-11-23 Holy Innocents vs Marist
+   boys 2026-2027 2026-11-23 M. L. King vs Mt. Zion, Jonesboro
+   boys 2026-2027 2026-11-24 Discovery vs St Andrews
+   boys 2026-2027 2026-11-24 East Paulding vs Furtah Prep
+   boys 2026-2027 2026-11-24 Greater Atlanta Christian vs Mae Jemison, AL
+   boys 2026-2027 2026-11-24 Northwest Whitfield vs Hixson High School, Hixson, TN
+   boys 2026-2027 2026-11-24 STEAM Academy vs Bulloch Academy
+   boys 2026-2027 2026-11-24 Woodland, Stockbridge vs Charles Henderson High School (Troy, Alabama)
+   boys 2026-2027 2026-11-27 Holy Innocents vs Southwest
+   boys 2026-2027 2026-11-27 Lumpkin County vs Union County
+   boys 2026-2027 2026-11-28 Jenkins vs Valdosta
+   boys 2026-2027 2026-11-28 New Manchester vs Union Grove
+   boys 2026-2027 2026-11-28 North Cobb Christian vs Hamilton Heights
+   boys 2026-2027 2026-11-30 Crawford County vs Tattnall Square
+   boys 2026-2027 2026-12-01 Alcovy vs Decatur
+   boys 2026-2027 2026-12-01 Darlington vs Kings Ridge
+   boys 2026-2027 2026-12-01 Discovery vs New Manchester
+   boys 2026-2027 2026-12-01 Dodge County vs Southwest
+   boys 2026-2027 2026-12-01 Douglass, Atlanta vs Stone Mountain
+   boys 2026-2027 2026-12-01 Dunwoody vs Meadowcreek
+   boys 2026-2027 2026-12-01 Elbert County vs Lincoln County
+   boys 2026-2027 2026-12-01 Fellowship Christian vs Cristo Rey
+   boys 2026-2027 2026-12-01 Heritage, Conyers vs Whitefield Academy
+   boys 2026-2027 2026-12-01 Hughes vs Westlake
+   boys 2026-2027 2026-12-01 KIPP Atlanta Collegiate vs Mays
+   boys 2026-2027 2026-12-01 Long County vs Wayne County
+   boys 2026-2027 2026-12-01 Mt. Zion, Jonesboro vs Sandy Creek
+   boys 2026-2027 2026-12-01 Tattnall County vs Vidalia
+   boys 2026-2027 2026-12-01 Terrell County vs Westover
+   boys 2026-2027 2026-12-01 Union County vs Murphy, NC
+   boys 2026-2027 2026-12-01 Windsor Forest vs May River
+   boys 2026-2027 2026-12-02 East Paulding vs North Paulding
+   boys 2026-2027 2026-12-02 STEAM Academy vs First Presbyterian Christian Academy
+   boys 2026-2027 2026-12-03 Atlanta International vs Atlanta Jewish Academy
+   boys 2026-2027 2026-12-03 Benedictine vs Pinewood Prep
+   boys 2026-2027 2026-12-03 Calhoun vs Jefferson
+   boys 2026-2027 2026-12-03 Dade County vs Georgia-Cumberland Academy
+   boys 2026-2027 2026-12-03 Franklin County vs Habersham Central
+   boys 2026-2027 2026-12-03 Hart County vs Woodmont, SC
+   boys 2026-2027 2026-12-03 Jackson vs Social Circle
+   boys 2026-2027 2026-12-03 Lanier County vs Valwood
+   boys 2026-2027 2026-12-01 Evans vs Greenbrier
+   girls 2026-2027 2026-11-07 Arabia Mountain vs Mt. Zion, Jonesboro
+   girls 2026-2027 2026-11-07 Atlanta Classical vs Washington
+   girls 2026-2027 2026-11-10 Mays vs Westlake
+   girls 2026-2027 2026-11-10 Mt. Zion, Jonesboro vs Utopian Academy
+   girls 2026-2027 2026-11-11 Monroe vs Sumter County
+   girls 2026-2027 2026-11-12 Hapeville vs Whitefield Academy
+   girls 2026-2027 2026-11-13 Eagles Landing vs Washington
+   girls 2026-2027 2026-11-13 M. L. King vs Stone Mountain
+   girls 2026-2027 2026-11-14 Franklin County vs Athens Christian
+   girls 2026-2027 2026-11-14 Habersham Central vs Rabun Gap
+   girls 2026-2027 2026-11-14 Windsor Forest vs St. Andrews
+   girls 2026-2027 2026-11-17 Aquinas vs Briarwood
+   girls 2026-2027 2026-11-17 Atkinson County vs Tift County
+   girls 2026-2027 2026-11-17 Atlanta Classical vs Heritage Prep
+   girls 2026-2027 2026-11-17 Bowdon vs Ranburne, AL
+   girls 2026-2027 2026-11-17 Clarkston vs Stone Mountain
+   girls 2026-2027 2026-11-17 Galloway vs Furtah Prep
+   girls 2026-2027 2026-11-17 Long County vs Robert Toombs
+   girls 2026-2027 2026-11-19 Aquinas vs Edmund Burke Academy
+   girls 2026-2027 2026-11-19 Georgia-Cumberland Academy vs Chisholm Trail Academy
+   girls 2026-2027 2026-11-19 Georgia-Cumberland Academy vs Forest Lake Academy
+   girls 2026-2027 2026-11-19 Long County vs Bulloch Academy
+   girls 2026-2027 2026-11-20 Charlton County vs Pierce County
+   girls 2026-2027 2026-11-20 Clarkston vs North Springs
+   girls 2026-2027 2026-11-21 Chestatee vs Skyline High (AL)
+   girls 2026-2027 2026-11-21 Hapeville vs Hiram
+   girls 2026-2027 2026-11-21 Josey vs Westside, Augusta
+   girls 2026-2027 2026-11-21 Lumpkin County vs The King's Academy
+   girls 2026-2027 2026-11-21 Peach County vs Southwest
+   girls 2026-2027 2026-11-21 Terrell County vs Westover
+   girls 2026-2027 2026-11-23 Alcovy vs Athens Academy
+   girls 2026-2027 2026-11-23 Chestatee vs Pisgah High (AL)
+   girls 2026-2027 2026-11-23 M. L. King vs Mt. Zion, Jonesboro
+   girls 2026-2027 2026-11-23 McIntosh County Academy vs Gadsden
+   girls 2026-2027 2026-11-23 North Cobb Christian vs TBA @ North Murray
+   girls 2026-2027 2026-11-23 Tattnall County vs Whitefield Academy
+   girls 2026-2027 2026-11-24 Mitchell County vs Seminole County
+   girls 2026-2027 2026-11-24 STEAM Academy vs Bulloch Academy
+   girls 2026-2027 2026-11-27 Baldwin vs Hancock Central
+   girls 2026-2027 2026-11-27 Calhoun vs Carver, Columbus
+   girls 2026-2027 2026-11-27 Lovejoy vs Mays
+   girls 2026-2027 2026-11-27 Lumpkin County vs Union County
+   girls 2026-2027 2026-11-27 North Hall vs Rabun Gap
+   girls 2026-2027 2026-11-30 Crawford County vs Tattnall Square
+   girls 2026-2027 2026-12-01 Alcovy vs Decatur
+   girls 2026-2027 2026-12-01 Cairo vs Seminole County
+   girls 2026-2027 2026-12-01 Cartersville vs Holy Innocents
+   girls 2026-2027 2026-12-01 Discovery vs New Manchester
+   girls 2026-2027 2026-12-01 Dodge County vs Southwest
+   girls 2026-2027 2026-12-01 Douglass, Atlanta vs Stone Mountain
+   girls 2026-2027 2026-12-01 Dunwoody vs Meadowcreek
+   girls 2026-2027 2026-12-01 Eagles Landing vs Hapeville
+   girls 2026-2027 2026-12-01 Evans vs Greenbrier
+   girls 2026-2027 2026-12-01 Fellowship Christian vs Kennesaw Mountain
+   girls 2026-2027 2026-12-01 Greater Atlanta Christian vs Stephenson
+   girls 2026-2027 2026-12-01 Heritage, Conyers vs Whitefield Academy
+   girls 2026-2027 2026-12-01 Hughes vs Westlake
+   girls 2026-2027 2026-12-01 KIPP Atlanta Collegiate vs Mays
+   girls 2026-2027 2026-12-01 Kendrick vs brookstone
+   girls 2026-2027 2026-12-01 Long County vs Wayne County
+   girls 2026-2027 2026-12-01 Metter vs Swainsboro
+   girls 2026-2027 2026-12-01 Mt. Bethel Christian vs Johnson Ferry Christian
+   girls 2026-2027 2026-12-01 Mt. Zion, Jonesboro vs Sandy Creek
+   girls 2026-2027 2026-12-01 North Cobb vs North Cobb Christian
+   girls 2026-2027 2026-12-01 Terrell County vs Westover
+   girls 2026-2027 2026-12-01 Thomas County Central vs Valdosta
+   girls 2026-2027 2026-12-01 Walker vs Dominion Christian
+   girls 2026-2027 2026-12-01 Windsor Forest vs May River
+   girls 2026-2027 2026-12-03 Calhoun vs Jefferson
+   girls 2026-2027 2026-12-03 Columbia vs Clovis West
+   girls 2026-2027 2026-12-03 Dade County vs Georgia-Cumberland Academy
+   girls 2026-2027 2026-12-03 Franklin County vs Habersham Central
+   girls 2026-2027 2026-12-03 Hart County vs Woodmont, SC
+   girls 2026-2027 2026-12-03 Jackson vs Social Circle
+   girls 2026-2027 2026-12-03 Lanier County vs Valwood
+   girls 2026-2027 2026-11-20 Salem vs Stone Mountain
+== one_sided: 18 total, 5 this season
+   boys 2026-2027 2026-12-17 Aquinas vs Westminster (only on Aquinas's page)
+   boys 2026-2027 2027-01-29 Aquinas vs Westminster (only on Aquinas's page)
+   boys 2026-2027 2027-02-09 Aquinas vs Westminster (only on Aquinas's page)
+   girls 2026-2027 2026-12-17 Aquinas vs Westminster (only on Aquinas's page)
+   girls 2026-2027 2027-01-29 Aquinas vs Westminster (only on Aquinas's page)
+== score_mismatch: 1 total, 0 this season
+   boys 2025-2026 2025-11-08 Decatur 71-73 vs Pebblebrook 72-70 (using Decatur's)
+== unmatched_ghsa_name: 5 total, 0 this season
+   boys 2024-2025 2024-12-21 Pelham vs 'Baker County' (GHSA game, name not on score page)
+   boys 2024-2025 2024-12-07 Stewart County vs 'Baker County' (GHSA game, name not on score page)
+   boys 2024-2025 2025-01-18 Stewart County vs 'Baker County' (GHSA game, name not on score page)
+   girls 2024-2025 2024-12-07 Stewart County vs 'Baker County' (GHSA game, name not on score page)
+   girls 2024-2025 2025-01-18 Stewart County vs 'Baker County' (GHSA game, name not on score page)
+== placeholder_opponent: 234 total, 1 this season
+   boys 2026-2027 2026-11-20 Oconee County vs 'Covenant Christian Showcase' 81.0-42.0 (no real opponent name; not rated)
+== self_game: 2 total, 0 this season
+   boys 2024-2025 2024-12-21 South Paulding listed as playing itself (63.0-58.0) - dropped
+   girls 2024-2025 2025-02-13 Carrollton listed as playing itself (70.0-39.0) - dropped
+== tie_score: 4 total, 0 this season
+   boys 2025-2026 2026-01-30 New Manchester 74-74 Villa Rica (basketball can't tie; not rated)
+   girls 2024-2025 2024-11-22 Douglas County 0-0 Sprayberry (basketball can't tie; not rated)
+   girls 2024-2025 2024-12-21 Taylor County 0-0 Wilkinson County (basketball can't tie; not rated)
+   girls 2024-2025 2025-01-11 Douglass, Atlanta 0-0 Northgate (basketball can't tie; not rated)
+== implausible_score: 5 total, 0 this season
+   boys 2025-2026 2026-01-16 Swainsboro 17-2 Treutlen
+   boys 2025-2026 2026-01-30 Cedar Grove 10-0 Stone Mountain
+   girls 2025-2026 2025-12-02 Bainbridge 7-0 Gadsden County
+   girls 2025-2026 2025-12-09 Effingham County 3-0 Frederica Academy
+   girls 2025-2026 2025-12-15 Gordon Central 0-7 Pepperell
+== same_day_repeat: 71 total, 2 this season
+   boys 2026-2027 2026-12-02 Central, Talbotton vs Randolph-Clay: 6 lines, paired in order
+   girls 2026-2027 2026-11-20 Salem vs Stone Mountain: 4 lines, paired in order
+== school_without_page: 26 total, 8 this season
+   boys 2026-2027 Furlow Charter: not on its own score page; games taken from opponents' pages (class A-DII)
+   boys 2026-2027 Greenforest Christian: not on its own score page; games taken from opponents' pages (class A-DI)
+   boys 2026-2027 Savannah Country Day: not on its own score page; games taken from opponents' pages (class A-DI)
+   boys 2026-2027 Southwest Atlanta Christian: not on its own score page; games taken from opponents' pages (class A-DI)
+   boys 2026-2027 Southwest Georgia STEM: not on its own score page; games taken from opponents' pages (class A-DII)
+   boys 2026-2027 W. D. Mohammed: not on its own score page; games taken from opponents' pages (class A-DI)
+   girls 2026-2027 Savannah Country Day: not on its own score page; games taken from opponents' pages (class A-DI)
+   girls 2026-2027 Webster County: not on its own score page; games taken from opponents' pages (class A)

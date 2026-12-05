@@ -1,0 +1,268 @@
+
+<div class="g-wrap">
+  <header class="g-head" id="top">
+    <p class="g-eyebrow">GHSA basketball · 2026–27 · <span data-draw="asof" data-source="params">—</span></p>
+    <div class="g-titlerow">
+      <h1>GHSA Basketball Dashboard</h1>
+      <div class="g-picks g-gender" role="group" aria-label="Boys or girls">
+        <button class="g-pick" data-gender="M" aria-pressed="true">Boys</button>
+        <button class="g-pick" data-gender="F" aria-pressed="false">Girls</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="g-tabs" role="tablist" aria-label="Dashboard sections">
+    <button class="g-tab" role="tab" id="tab-teams" data-tab="teams" aria-selected="true" aria-controls="teams">Teams</button>
+    <button class="g-tab" role="tab" id="tab-week" data-tab="week" aria-selected="false" aria-controls="week">This Week's Games</button>
+    <button class="g-tab" role="tab" id="tab-resume" data-tab="resume" aria-selected="false" aria-controls="resume">Résumé</button>
+    <button class="g-tab" role="tab" id="tab-rankings" data-tab="rankings" aria-selected="false" aria-controls="rankings">Rankings</button>
+    <button class="g-tab" role="tab" id="tab-matchups" data-tab="matchups" aria-selected="false" aria-controls="matchups">Matchups</button>
+    <button class="g-tab" role="tab" id="tab-live" data-tab="live" aria-selected="false" aria-controls="live">Live</button>
+  </nav>
+
+  <!-- ===================== TEAMS ===================== -->
+  <section class="g-page" id="teams" role="tabpanel" aria-labelledby="tab-teams">
+    <div class="g-ctrl">
+      <div class="g-field"><label for="team-pick">Team</label>
+        <select class="dash-select" id="team-pick" data-draw="teampick" data-source="teams" aria-label="Pick a team"></select></div>
+      <div class="g-field"><span class="g-label" style="text-transform:none;letter-spacing:0">Our teams</span>
+        <div class="g-picks" id="our-teams">
+          <button class="g-pick" data-team="Cartersville" aria-pressed="true">Cartersville</button>
+          <button class="g-pick" data-team="Cass" aria-pressed="false">Cass</button>
+          <button class="g-pick" data-team="Adairsville" aria-pressed="false">Adairsville</button>
+          <button class="g-pick" data-team="Woodland, Cartersville" aria-pressed="false">Woodland</button>
+        </div></div>
+    </div>
+
+    <div class="g-sec" id="profile">
+      <div class="g-profile-head">
+        <h3 data-draw="pname" data-source="teams">—</h3>
+        <span class="g-sub" data-draw="psub" data-source="teams">—</span>
+        <span data-draw="pchip" data-source="teams"></span>
+      </div>
+      <p class="g-take" id="profile-blurb" data-draw="pblurb" data-source="teams schedule odds">—</p>
+      <div class="g-tiles" id="profile-tiles">
+        <div class="g-tile"><span class="g-label">Record</span><span class="g-val" data-draw="pv" data-field="record">—</span><span class="g-aux">Colley <span data-draw="pv" data-field="colley_rank_class" data-fmt="rank">—</span> in class</span></div>
+        <div class="g-tile"><span class="g-label">Power rating</span><span class="g-val" data-draw="pv" data-field="power" data-fmt="signed1">—</span><span class="g-aux"><span data-draw="pv" data-field="power_rank_class" data-fmt="rank">—</span> in class · ±<span data-draw="pv" data-field="power_80" data-fmt="dec1">—</span></span></div>
+        <div class="g-tile"><span class="g-label">Offense</span><span class="g-val" data-draw="pv" data-field="off_rating" data-fmt="signed1">—</span><span class="g-aux"><span data-draw="pv" data-field="off_rank_class" data-fmt="rank">—</span> · <span data-draw="pv" data-field="ppg" data-fmt="dec1">—</span> pts/game</span></div>
+        <div class="g-tile"><span class="g-label">Defense</span><span class="g-val" data-draw="pv" data-field="def_rating" data-fmt="signed1">—</span><span class="g-aux"><span data-draw="pv" data-field="def_rank_class" data-fmt="rank">—</span> · <span data-draw="pv" data-field="papg" data-fmt="dec1">—</span> allowed/game</span></div>
+        <div class="g-tile"><span class="g-label">WBHF Résumé</span><span class="g-val" data-draw="pv" data-field="resume_rank_class" data-fmt="rank">—</span><span class="g-aux">in class · GHSA PSR <span data-draw="pv" data-field="psr_rank_class" data-fmt="rank">—</span></span></div>
+        <div class="g-tile"><span class="g-label">Wins above playoff team</span><span class="g-val" data-draw="pv" data-field="wapt" data-fmt="signed2">—</span><span class="g-aux"><span data-draw="pv" data-field="wapt_rank_class" data-fmt="rank">—</span> · schedule <span data-draw="pv" data-field="sos" data-fmt="signed1">—</span></span></div>
+      </div>
+      <div class="g-grid2">
+        <div class="g-panel" id="profile-next">
+          <h3>Next game and playoff picture</h3>
+          <div class="g-next" data-draw="pnext" data-source="schedule">—</div>
+          <div class="g-odds" data-draw="podds" data-source="odds"></div>
+        </div>
+        <div class="g-panel" id="profile-chart">
+          <h3>Game by game: actual vs. predicted margin</h3>
+          <p class="g-note">Bars are the final margin. Dots are what the model expected before tip-off.</p>
+          <div class="g-chart" data-draw="pchart" data-source="schedule">—</div>
+        </div>
+      </div>
+      <div class="g-panel" id="profile-schedule">
+        <h3>Schedule and results</h3>
+        <div class="g-tablewrap">
+          <table class="g-t" id="schedule-table">
+            <thead><tr><th>Date</th><th>Opponent</th><th>Site</th><th>Result</th><th class="n">For</th><th class="n">Against</th><th>Pregame win chance</th></tr></thead>
+            <tbody data-draw="psched" data-source="schedule"></tbody>
+          </table>
+        </div>
+        <p class="g-note">Pregame win chance for played games is what the model said before that game, using only games played earlier. Upcoming games show the projected score in italics. Click an opponent to open its profile.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THIS WEEK'S GAMES ===================== -->
+  <section class="g-page" id="week" role="tabpanel" aria-labelledby="tab-week" hidden>
+    <div class="g-sec">
+      <h2>Games in the next 7 days</h2>
+      <p class="g-note">Every scheduled GHSA-vs-GHSA game in the next week, with our projected score and each favorite's chance to win. Games against out-of-state or non-member schools and unnamed tournament slots aren't predicted. Click a team to open its profile.</p>
+    </div>
+    <div class="g-ctrl">
+      <div class="g-field"><label for="wk-class">Class</label>
+        <select class="dash-select" id="wk-class" aria-label="Class for this week's games">
+          <option value="" selected>All classes</option><option value="7A">7A</option><option value="6A">6A</option><option value="5A">5A</option><option value="4A">4A</option><option value="3A">3A</option><option value="2A">2A</option><option value="A">A</option><option value="Private">Private</option>
+        </select></div>
+      <div class="g-field"><label for="wk-sort">Sort by</label>
+        <select class="dash-select" id="wk-sort" aria-label="Sort this week's games">
+          <option value="date" selected>Date</option><option value="close">Closest games first</option><option value="lopsided">Biggest favorites first</option><option value="best">Best matchups (combined power)</option>
+        </select></div>
+      <div class="g-field"><label for="wk-search">Find a team</label>
+        <input class="g-input" id="wk-search" type="search" placeholder="Type a school" autocomplete="off"></div>
+    </div>
+    <div class="g-panel" id="week-board">
+      <div class="g-tablewrap g-scroll">
+        <table class="g-t" id="week-table">
+          <thead><tr>
+            <th>Date</th><th>Away</th><th>Class</th><th>Record</th><th>Home</th><th>Class</th><th>Record</th>
+            <th class="n">Away pts</th><th class="n">Home pts</th><th>Favorite</th><th>Win chance</th><th class="n">Spread</th>
+          </tr></thead>
+          <tbody data-draw="wkrows" data-source="games"></tbody>
+        </table>
+      </div>
+      <p class="g-note" data-draw="wkcount" data-source="games">—</p>
+    </div>
+    <div class="g-panel" id="upset-watch">
+      <h3>Closest games statewide</h3>
+      <p class="g-note">The 10 games this week where the favorite's chance is lowest. The tick marks 50%.</p>
+      <div class="g-list" data-draw="closest" data-source="games">—</div>
+    </div>
+  </section>
+
+  <!-- ===================== RÉSUMÉ ===================== -->
+  <section class="g-page" id="resume" role="tabpanel" aria-labelledby="tab-resume" hidden>
+    <div class="g-sec">
+      <h2>Résumé rankings</h2>
+      <p class="g-note">What each team has done, not how good it is. The power rating answers "who would win?"; this answers "who has earned it?"</p>
+      <p class="g-note">WBHF Résumé blends wins above a playoff team (70%) with Colley (30%), using only actual wins and losses, then respects head-to-head: when two teams in a class are comparable (the winner has no more losses, the two are within 0.40 SD on the blend, and the move is 6 spots or fewer), the winner ranks directly above the team it beat, unless that would put it above a team that beat it. Head-to-head means the season series: a 2–1 edge counts, a 1–1 split counts for nobody, and three-team cycles move nobody.</p>
+    </div>
+    <div class="g-ctrl">
+      <div class="g-field"><label for="rs-class">Class</label>
+        <select class="dash-select" id="rs-class" aria-label="Class for résumé rankings">
+          <option value="7A">7A</option><option value="6A">6A</option><option value="5A" selected>5A</option><option value="4A">4A</option><option value="3A">3A</option><option value="2A">2A</option><option value="A">A</option><option value="Private">Private</option>
+        </select></div>
+      <div class="g-field"><label for="rs-search">Find a team</label>
+        <input class="g-input" id="rs-search" type="search" placeholder="Type a school" autocomplete="off"></div>
+    </div>
+    <div class="g-panel" id="resume-table-panel">
+      <div class="g-tablewrap g-scroll">
+        <table class="g-t" id="resume-table">
+          <thead><tr>
+            <th class="n">WBHF Résumé</th><th>Team</th><th>Record</th>
+            <th class="n">WAPT</th><th class="n">Playoff team matches</th><th class="n">Elite team matches</th>
+            <th class="n">WAPT #</th><th class="n">Colley #</th><th class="n">Schedule</th>
+            <th class="n">Rating vs résumé</th><th>Best win</th><th>Losses</th><th>Head-to-head</th>
+          </tr></thead>
+          <tbody data-draw="rsrows" data-source="teams"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="g-note">Wins above a playoff team (WAPT) = actual GHSA wins minus the wins a playoff-caliber team (the 32nd-best power rating in that bracket) would expect against the same schedule, at the same sites. Opponent strength comes from our ratings; the team's own rating plays no part, and margin doesn't matter. "Playoff team matches" is the chance that team would do as well or better; lower is a harder record to earn. "Elite team matches" uses the class's No. 4 team and separates the top. Colley ranks from wins and losses alone, adjusted for schedule. Schedule = losses a playoff team would expect against it (No. 1 is the hardest). Rating vs résumé = power rank minus résumé rank: positive means the résumé is better than the team. Non-GHSA opponents and forfeits are left out. Ranks of best wins and losses are power ranks within the opponent's class. Early in the season these move a lot.</p>
+  </section>
+
+  <!-- ===================== RANKINGS ===================== -->
+  <section class="g-page" id="rankings" role="tabpanel" aria-labelledby="tab-rankings" hidden>
+    <div class="g-ctrl">
+      <div class="g-field"><label for="rk-class">Class</label>
+        <select class="dash-select" id="rk-class" aria-label="Class for rankings">
+          <option value="">All classes</option><option value="7A">7A</option><option value="6A">6A</option><option value="5A" selected>5A</option><option value="4A">4A</option><option value="3A">3A</option><option value="2A">2A</option><option value="A">A</option><option value="Private">Private</option>
+        </select></div>
+      <div class="g-field"><label for="rk-sort">Rank by</label>
+        <select class="dash-select" id="rk-sort" aria-label="Rank by">
+          <option value="resume" selected>WBHF Résumé</option><option value="power">Power rating (Bayesian)</option><option value="psr">GHSA PSR</option><option value="colley">Colley</option><option value="wapt">Wins above playoff team</option><option value="off">Offense</option><option value="def">Defense</option><option value="custom">Your ranking</option>
+        </select></div>
+      <div class="g-field"><label for="rk-search">Find a team</label>
+        <input class="g-input" id="rk-search" type="search" placeholder="Type a school" autocomplete="off"></div>
+    </div>
+
+    <div class="g-panel" id="custom-ranking">
+      <div class="g-ctrl" style="justify-content:space-between"><h3>Build your own ranking</h3><button class="g-btn" id="w-reset" type="button">Reset weights</button></div>
+      <p class="g-note">Starts at the WBHF Résumé blend (70% WAPT, 30% Colley) without the head-to-head step. Each measure is standardized within the teams shown, then blended by your weights. Moving a slider switches the table to Your ranking.</p>
+      <div class="g-weights">
+        <div><label for="w-power">Power rating <span id="w-power-v" data-draw="wl">—</span></label><input type="range" id="w-power" min="0" max="100" step="5" value="0"></div>
+        <div><label for="w-psr">GHSA PSR <span id="w-psr-v" data-draw="wl">—</span></label><input type="range" id="w-psr" min="0" max="100" step="5" value="0"></div>
+        <div><label for="w-colley">Colley <span id="w-colley-v" data-draw="wl">—</span></label><input type="range" id="w-colley" min="0" max="100" step="5" value="30"></div>
+        <div><label for="w-wapt">Wins above playoff team <span id="w-wapt-v" data-draw="wl">—</span></label><input type="range" id="w-wapt" min="0" max="100" step="5" value="70"></div>
+        <div><label for="w-off">Offense <span id="w-off-v" data-draw="wl">—</span></label><input type="range" id="w-off" min="0" max="100" step="5" value="0"></div>
+        <div><label for="w-def">Defense <span id="w-def-v" data-draw="wl">—</span></label><input type="range" id="w-def" min="0" max="100" step="5" value="0"></div>
+      </div>
+    </div>
+
+    <div class="g-panel" id="rank-table-panel">
+      <div class="g-tablewrap g-scroll">
+        <table class="g-t" id="rank-table">
+          <thead><tr>
+            <th class="n">Rank</th><th>Team</th><th>Class</th><th>Record</th>
+            <th class="n" data-sort="resume" tabindex="0">Résumé #</th>
+            <th class="n" data-sort="power" tabindex="0">Power</th>
+            <th class="n" data-sort="psr" tabindex="0">GHSA PSR</th>
+            <th class="n" data-sort="colley" tabindex="0">Colley #</th>
+            <th class="n" data-sort="wapt" tabindex="0">WAPT</th>
+            <th class="n" data-sort="off" tabindex="0">Off</th>
+            <th class="n" data-sort="def" tabindex="0">Def</th>
+            <th class="n">PPG</th><th class="n">Opp PPG</th>
+            <th class="n">Sched</th>
+            <th>Trend</th>
+            <th class="n" data-sort="custom" tabindex="0">Your score</th>
+            <th>Head-to-head</th>
+          </tr></thead>
+          <tbody data-draw="rkrows" data-source="teams"></tbody>
+        </table>
+      </div>
+      <p class="g-note">Click a column heading to rank by it, or a team to open its profile. Résumé # is within the class; with All classes it sorts by the blended score. Colley # is statewide. Sched is the average power rating of GHSA opponents. GHSA PSR is GHSA's own number, shown for comparison; it plays no part in our ratings. Teams that haven't played yet show last season's rating as Power.</p>
+    </div>
+
+    <div class="g-panel" id="resume-vs-strength">
+      <h3>Résumé vs. strength</h3>
+      <p class="g-note">GHSA's PSR (résumé, across) against our power rating (how good, up). Teams above the dashed line are better than their PSR says.</p>
+      <div class="g-chart" data-draw="scatter" data-source="teams">—</div>
+    </div>
+  </section>
+
+  <!-- ===================== MATCHUPS ===================== -->
+  <section class="g-page" id="matchups" role="tabpanel" aria-labelledby="tab-matchups" hidden>
+    <div class="g-sec" id="build-matchup">
+      <h2>Build a matchup</h2>
+      <div class="g-ctrl">
+        <div class="g-field"><label for="mu-a">Team A</label><select class="dash-select" id="mu-a" data-draw="mupick" data-side="a" data-source="teams" aria-label="Team A"></select></div>
+        <div class="g-field"><label for="mu-b">Team B</label><select class="dash-select" id="mu-b" data-draw="mupick" data-side="b" data-source="teams" aria-label="Team B"></select></div>
+        <div class="g-field"><label for="mu-site">Site</label>
+          <select class="dash-select" id="mu-site" aria-label="Site"><option value="0" selected>Neutral site</option><option value="1">Team A at home</option><option value="-1">Team B at home</option></select></div>
+        <button class="g-btn" id="mu-swap" type="button">Swap teams</button>
+      </div>
+      <div class="g-panel" data-draw="muout" data-source="teams params">—</div>
+      <p class="g-note">Worked out in your browser from the two teams' power ratings, their uncertainty, home court and the offense/defense split, with the same formulas as the update's predictions. Projections, not betting advice.</p>
+    </div>
+
+    <div class="g-sec" id="scorecard">
+      <h2>How accurate the model has been</h2>
+      <div class="g-kpis" data-draw="kpis" data-source="scorecard backtest">—</div>
+      <div class="g-grid2">
+        <div class="g-panel" id="weekly-accuracy">
+          <h3>Accuracy by update</h3>
+          <p class="g-note">Predictions saved before tip-off and scored after the games, one bar per update (Wed–Fri and Sat–Tue games).</p>
+          <div class="g-chart" data-draw="weekly" data-source="scorecard">—</div>
+        </div>
+        <div class="g-panel" id="calibration">
+          <h3>Do the probabilities hold up?</h3>
+          <p class="g-note">Favorites grouped by their predicted chance. Dots on the line mean the percentages were right; below it, overconfident. Hollow dots: 2025–26 walk-forward backtest. Filled dots: this season's saved predictions.</p>
+          <div class="g-chart" data-draw="calib" data-source="calibration">—</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LIVE ===================== -->
+  <section class="g-page" id="live" role="tabpanel" aria-labelledby="tab-live" hidden>
+    <div class="g-sec">
+      <h2>Live win probability</h2>
+      <p class="g-note">For the booth: pick the game, then keep the score, quarter, clock and possession current. The chance to win updates as you go, and "Copy line" gives you a sentence to read on air. Log moments after runs or at quarter breaks to build a chart of the game; "Download log" (or "Copy log", then paste into a .csv file) saves it so the model can be checked against real Georgia games.</p>
+    </div>
+    <div class="g-live" data-draw="livewp" data-source="teams params games">—</div>
+    <p class="g-note">Before tip-off the chance comes from the power ratings, as in the predictions. During the game it uses the score margin, the share of the 32 minutes left, who has the ball and the pregame expectation, the same structure as our college basketball live model (fit on NCAA play-by-play and tested on two held-out seasons, where it beat ESPN's). In the last two minutes an end-game formula takes over; a tie at the horn is priced as a 4-minute overtime. It doesn't know about fouls to give, bonus situations, injuries or foul trouble. The high school version hasn't been checked against Georgia play-by-play yet, because none is published; logged booth games are how we'll check it. Entries stay while this page is open and reset when it reloads. Projections, not betting advice.</p>
+  </section>
+
+  <details class="g-defs" id="definitions" open>
+    <summary>What each number means</summary>
+    <dl>
+      <dt>WBHF Résumé</dt><dd>Our own blend of the résumé rankings for each team: what a team has earned with its wins and losses against the schedule it played. It's 70% wins above a playoff team and 30% Colley, compared within the class, and a head-to-head series win counts when two teams are close.</dd>
+      <dt>Power rating</dt><dd>How good a team is overall, regardless of record or résumé. It's in points: +20 means 20 points better than an average GHSA team on a neutral floor. It starts from last season's rating and this season's results take over as games come in. It drives every prediction here. "±" is the range the true rating is 80% likely to fall in.</dd>
+      <dt>Offense</dt><dd>How many more points a team scores than an average offense would against the same defenses. Pts/game is the plain average, before adjusting for opponents.</dd>
+      <dt>Defense</dt><dd>How many points a team keeps off the board compared with an average defense against the same offenses. Higher is better. Allowed/game is the plain average. Offense plus defense is roughly the power rating.</dd>
+      <dt>Wins above playoff team (WAPT)</dt><dd>How many more games a team won than a borderline playoff team would have against the same schedule. +3 means three more wins than a bubble team would be expected to get.</dd>
+      <dt>Colley</dt><dd>A computer ranking from wins and losses only, adjusted for who you played. Margin doesn't count.</dd>
+      <dt>GHSA PSR</dt><dd>The GHSA's official Post Season Ranking, which picks and seeds the state tournament: 35% win percentage, 35% opponents' win percentage, 30% opponents' opponents' win percentage. Shown for comparison only.</dd>
+      <dt>Projected PSR</dt><dd>Where a team's GHSA PSR is likely to finish in its bracket after the regular season, from thousands of simulations of the remaining games. The top 32 make the state tournament and the top 16 host a first-round game (region champions are also guaranteed a top-16 seed, which this doesn't model yet).</dd>
+      <dt>Playoff team matches</dt><dd>How often a borderline playoff team would match or beat a team's record against the same schedule. Lower means a harder record to earn.</dd>
+      <dt>Elite team matches</dt><dd>The same idea with the class's No. 4 team. It separates the best records from each other.</dd>
+      <dt>Schedule</dt><dd>How tough a team's schedule was. On the Résumé tab it's a rank (No. 1 is the hardest); on the Rankings tab it's the average power rating of GHSA opponents.</dd>
+      <dt>Rating vs résumé</dt><dd>Whether a team's résumé is better (+) or worse (−) than how good the team actually is: power rank minus résumé rank.</dd>
+      <dt>Trend</dt><dd>Whether a team is playing better or worse lately than its season rating, from its last 4 games against the competition: 🔥 Fire (8+ points better), Up (4+), Steady, Down, 🧊 Ice (8+ worse). It's for color and doesn't change the predictions; in testing it didn't make them better.</dd>
+      <dt>Win chance and projected score</dt><dd>The chance to win and the expected score, from both teams' power ratings, offense and defense, and home court (about 2 points).</dd>
+      <dt>Live win probability</dt><dd>The chance to win from the current score, time left, possession and the pregame expectation. See the Live tab.</dd>
+    </dl>
+    <p class="g-note">All of it is projections, not betting advice.</p>
+  </details>
+</div>

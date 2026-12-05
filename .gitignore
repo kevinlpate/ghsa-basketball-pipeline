@@ -1,0 +1,13 @@
+__pycache__/
+site/
+site_repo/
+data/clean/
+data/raw/*/2026-2027/explain/
+data/raw/*/2026-2027/explain_ids.json
+output/dashboard/
+output/archive/*.xlsx
+output/archive/_build_tests/
+output/GHSA_Basketball_Dashboard.html
+output/backtest_rows.csv
+output/fetch_log.txt
+.DS_Store
