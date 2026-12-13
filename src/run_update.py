@@ -28,6 +28,18 @@ def today_et():
     return datetime.datetime.now(ZoneInfo("America/New_York")).date()
 
 
+def stale_guard(asof):
+    """Stop the run if GHSA scores look stale: most games from 2-6 days ago still unscored.
+    (Dec 2026: cloud runs reused Dec 5 pages for a week because a git clone made them look new.)"""
+    import pandas as pd
+    g = pd.read_csv(ROOT / "data" / "clean" / "games.csv", low_memory=False)
+    lo, hi = str(asof - datetime.timedelta(days=6)), str(asof - datetime.timedelta(days=2))
+    w = g[(g.date >= lo) & (g.date <= hi) & (g.stage == "regular") & ~g.placeholder.astype(bool)]
+    if len(w) >= 40 and (~w.played.astype(bool)).mean() > 0.5:
+        raise SystemExit(f"STALE DATA: {(~w.played.astype(bool)).sum()} of {len(w)} games from {lo} to {hi} have no "
+                         "score. GHSA pages were probably not re-downloaded (or GHSA stopped posting). Not publishing.")
+
+
 def main(argv):
     if "--no-fetch" not in argv:
         step("fetch GHSA")
@@ -38,6 +50,8 @@ def main(argv):
             print("!! fetch failed, continuing with the pages already downloaded:", e)
     step("parse"); import parse; parse.main()
     asof = today_et()
+    if "--allow-stale" not in argv:
+        stale_guard(asof)
     hp_path = OUT / "hyperparams.json"
     hp_json = json.loads(hp_path.read_text()) if hp_path.exists() else {}
     R = {}

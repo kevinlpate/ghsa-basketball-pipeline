@@ -27,8 +27,25 @@ FIRST_SEASON = 2024
 FRESH_HOURS = 6   # a raw file downloaded within this many hours is reused (lets an interrupted run resume)
 
 
+STAMPS = RAW / "fetch_stamps.json"   # download time per raw file, committed with the data
+
+
+def _stamps():
+    try:
+        return json.loads(STAMPS.read_text())
+    except Exception:  # noqa
+        return {}
+
+
+def stamp(f):
+    """Record that f was just downloaded. File mtimes can't be trusted: a git clone stamps every file 'now'."""
+    st = _stamps(); st[str(f.relative_to(RAW))] = time.time()
+    STAMPS.write_text(json.dumps(st, indent=0, sort_keys=True))
+
+
 def fresh(f):
-    return f.exists() and (time.time() - f.stat().st_mtime) < FRESH_HOURS * 3600
+    t = _stamps().get(str(f.relative_to(RAW))) if f.is_relative_to(RAW) else None
+    return f.exists() and t is not None and (time.time() - t) < FRESH_HOURS * 3600
 
 
 def season_for(d):
@@ -87,7 +104,7 @@ def crawl_explain(g, season, d, id_seed, all_names, resume=True):
             p = get(f"/schedule-view/{g}-BB.{season}/rankings/{tid}")
         except Exception as e:  # noqa
             print("    !! explain", tid, e); fetched.add(tid); continue
-        (ed / f"{tid}.html").write_text(p); fetched.add(tid)
+        (ed / f"{tid}.html").write_text(p); stamp(ed / f"{tid}.html"); fetched.add(tid)
         new = team_blocks_explain(p) - covered
         covered |= team_blocks_explain(p); known.update(ids_on(p))
         if not new:  # page lists nothing new (team with no games) - still mark it
@@ -132,7 +149,7 @@ def main(argv):
                 if fresh(d / f"{tab}.html") and "--force" not in argv:
                     print(f"    {tab}: fresh copy reused"); continue
                 p = get(f"/schedule-view/{g}-BB.{s}/{tab}")
-                (d / f"{tab}.html").write_text(p); print(f"    {tab}: {len(p):,} bytes")
+                (d / f"{tab}.html").write_text(p); stamp(d / f"{tab}.html"); print(f"    {tab}: {len(p):,} bytes")
             names = set(re.findall(r'<tr class="schedule-head"><td colspan="5"><strong>(.*?)</strong>',
                                    (d / "scores.html").read_text()))
             names = {H.unescape(re.sub(r"<[^>]+>", "", n)).strip() for n in names}
@@ -145,7 +162,7 @@ def main(argv):
                 continue
             try:
                 b = get(f"/bracket-exporter?sport=basketball&season={s}&group={word}&fname=b.csv")
-                (d / "brackets.csv").write_text(b); print(f"    brackets: {len(b):,} bytes")
+                (d / "brackets.csv").write_text(b); stamp(d / "brackets.csv"); print(f"    brackets: {len(b):,} bytes")
             except Exception as e:  # noqa
                 print("    !! brackets", e)
         if only and not any(o.startswith(g) for o in only):
