@@ -1,13 +1,13 @@
-GHSA basketball data quality report  (raw fetched 2026-12-13T20:58+00:00 UTC)
+GHSA basketball data quality report  (raw fetched 2026-12-14T13:41+00:00 UTC)
 
 [girls 2024-2025] teams=430  played=5743 (state playoffs 246)  GHSA-vs-GHSA=4867  vs non-GHSA=630  neutral=804  site from explain/schedule/none = 4735/132/0  forfeits=22
 [girls 2025-2026] teams=427  played=5885 (state playoffs 242)  GHSA-vs-GHSA=4979  vs non-GHSA=664  neutral=841  site from explain/schedule/none = 4834/145/0  forfeits=66
-[girls 2026-2027] teams=426  played=1456 (state playoffs 0)  GHSA-vs-GHSA=1298  vs non-GHSA=158  neutral=212  site from explain/schedule/none = 0/1298/0  forfeits=6
+[girls 2026-2027] teams=426  played=1481 (state playoffs 0)  GHSA-vs-GHSA=1323  vs non-GHSA=158  neutral=212  site from explain/schedule/none = 0/1323/0  forfeits=6
 [boys 2024-2025] teams=436  played=6105 (state playoffs 248)  GHSA-vs-GHSA=5031  vs non-GHSA=826  neutral=929  site from explain/schedule/none = 4869/162/0  forfeits=25
 [boys 2025-2026] teams=436  played=6216 (state playoffs 248)  GHSA-vs-GHSA=5129  vs non-GHSA=839  neutral=939  site from explain/schedule/none = 4973/156/0  forfeits=31
-[boys 2026-2027] teams=434  played=1498 (state playoffs 0)  GHSA-vs-GHSA=1281  vs non-GHSA=217  neutral=223  site from explain/schedule/none = 0/1281/0  forfeits=5
+[boys 2026-2027] teams=434  played=1517 (state playoffs 0)  GHSA-vs-GHSA=1300  vs non-GHSA=217  neutral=225  site from explain/schedule/none = 0/1300/0  forfeits=5
 
-== missing_score: 437 total, 297 this season
+== missing_score: 513 total, 373 this season
    boys 2026-2027 2026-11-07 Atlanta Classical vs Washington
    boys 2026-2027 2026-11-07 Drew Charter School vs Cristo Rey
    boys 2026-2027 2026-11-07 Mt. Zion, Jonesboro vs Stephenson
@@ -98,9 +98,7 @@ GHSA basketball data quality report  (raw fetched 2026-12-13T20:58+00:00 UTC)
    boys 2026-2027 2026-12-11 Bleckley County vs Hawkinsville
    boys 2026-2027 2026-12-11 Bremen vs Heard County
    boys 2026-2027 2026-12-11 Brookwood vs Duluth
-   boys 2026-2027 2026-12-11 Bryan County vs Screven County
    boys 2026-2027 2026-12-11 Cairo vs Thomas County Central
-   boys 2026-2027 2026-12-11 Carrollton vs Landmark Christian
    boys 2026-2027 2026-12-11 Carver, Atlanta vs McNair
    boys 2026-2027 2026-12-11 Cass vs Dalton
    boys 2026-2027 2026-12-11 Centennial vs Chattahoochee
@@ -110,17 +108,13 @@ GHSA basketball data quality report  (raw fetched 2026-12-13T20:58+00:00 UTC)
    boys 2026-2027 2026-12-11 Charlton County vs Pierce County
    boys 2026-2027 2026-12-11 Clarkston vs Greater Atlanta Christian
    boys 2026-2027 2026-12-11 Coahulla Creek vs Union County
-   boys 2026-2027 2026-12-11 Collins Hill vs Dacula
    boys 2026-2027 2026-12-11 Columbia vs Redan
    boys 2026-2027 2026-12-11 Crisp County vs Dooly County
    boys 2026-2027 2026-12-11 Decatur vs Midtown
    boys 2026-2027 2026-12-11 Discovery vs Mill Creek
-   boys 2026-2027 2026-12-11 Drew Charter School vs Rockdale County
-   boys 2026-2027 2026-12-11 Dublin vs Emanuel County Institute
    boys 2026-2027 2026-12-11 Echols County vs Crisp Academy
    boys 2026-2027 2026-12-11 Etowah vs North Paulding
    boys 2026-2027 2026-12-11 Evans vs Grovetown
-   boys 2026-2027 2026-12-11 Franklin County vs Washington-Wilkes
    boys 2026-2027 2026-12-11 Gainesville vs Johns Creek
    boys 2026-2027 2026-12-11 Galloway vs Kings Ridge
    boys 2026-2027 2026-12-11 Habersham Central vs Loganville
@@ -133,7 +127,6 @@ GHSA basketball data quality report  (raw fetched 2026-12-13T20:58+00:00 UTC)
    boys 2026-2027 2026-12-11 Jackson vs Jasper County
    boys 2026-2027 2026-12-11 Johnson County vs Twiggs County
    boys 2026-2027 2026-12-11 KIPP Atlanta Collegiate vs Desoto, TX
-   boys 2026-2027 2026-12-11 LaFayette vs Sonoraville
    boys 2026-2027 2026-12-11 LaGrange vs Brookstone School
    boys 2026-2027 2026-12-11 Liberty County vs Windsor Forest
    boys 2026-2027 2026-12-11 Manchester vs Trion
@@ -145,7 +138,6 @@ GHSA basketball data quality report  (raw fetched 2026-12-13T20:58+00:00 UTC)
    boys 2026-2027 2026-12-11 Morrow vs Westlake
    boys 2026-2027 2026-12-11 Mt. Bethel Christian vs St. Francis
    boys 2026-2027 2026-12-11 Mt. Zion, Jonesboro vs Woodland, Stockbridge
-   boys 2026-2027 2026-12-11 Norcross vs North Gwinnett
    boys 2026-2027 2026-12-11 North Springs vs Westminster
    boys 2026-2027 2026-12-11 Northeast vs Northside, Warner Robins
    boys 2026-2027 2026-12-11 Richmond Academy vs Westside, Augusta
@@ -155,9 +147,17 @@ GHSA basketball data quality report  (raw fetched 2026-12-13T20:58+00:00 UTC)
    boys 2026-2027 2026-12-11 Tri-Cities vs Woodward Academy
    boys 2026-2027 2026-12-11 Walton vs Wheeler
    boys 2026-2027 2026-12-11 Woodville-Tompkins vs Country Day
-   girls 2026-2027 2026-11-07 Arabia Mountain vs Mt. Zion, Jonesboro
-   girls 2026-2027 2026-11-07 Atlanta Classical vs Washington
-   girls 2026-2027 2026-11-10 Mays vs Westlake
+   boys 2026-2027 2026-12-12 Bacon County vs Wheeler County
+   boys 2026-2027 2026-12-12 Banneker vs Stockbridge
+   boys 2026-2027 2026-12-12 Blessed Trinity vs Weber School
+   boys 2026-2027 2026-12-12 Bremen vs Chattooga
+   boys 2026-2027 2026-12-12 Bryan County vs Jenkins County
+   boys 2026-2027 2026-12-12 Cairo vs Dougherty
+   boys 2026-2027 2026-12-12 Callaway vs Greenville
+   boys 2026-2027 2026-12-12 Carver, Columbus vs Warner Robins
+   boys 2026-2027 2026-12-12 Cedar Grove vs Rockdale County
+   boys 2026-2027 2026-12-12 Cedar Shoals vs Discovery
+   boys 2026-2027 2026-12-12 Claxton vs Tattnall County
 == one_sided: 18 total, 5 this season
    boys 2026-2027 2026-12-17 Aquinas vs Westminster (only on Aquinas's page)
    boys 2026-2027 2027-01-29 Aquinas vs Westminster (only on Aquinas's page)
