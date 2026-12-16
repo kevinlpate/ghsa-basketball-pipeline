@@ -1,19 +1,19 @@
 gender,state,pregame,in_game
 M,"tip-off, pregame home by 0",0.5,0.5
-M,"tip-off, pregame home by 5",0.647,0.651
-M,"tip-off, pregame home by 12",0.817,0.819
-M,home +5 at half (even teams),,0.701
-M,"home +10, 8:00 left (even teams)",,0.912
-M,"home +3, 1:00 left, home ball (even teams)",,0.847
-M,"home +3, 1:00 left, away ball (even teams)",,0.762
-M,"home -2, 0:10 left, home ball (even teams)",,0.23
+M,"tip-off, pregame home by 5",0.648,0.652
+M,"tip-off, pregame home by 12",0.819,0.821
+M,home +5 at half (even teams),,0.702
+M,"home +10, 8:00 left (even teams)",,0.914
+M,"home +3, 1:00 left, home ball (even teams)",,0.849
+M,"home +3, 1:00 left, away ball (even teams)",,0.763
+M,"home -2, 0:10 left, home ball (even teams)",,0.229
 M,tied at the horn (to OT) (even teams),,0.5
 F,"tip-off, pregame home by 0",0.5,0.5
-F,"tip-off, pregame home by 5",0.64,0.644
-F,"tip-off, pregame home by 12",0.806,0.81
-F,home +5 at half (even teams),,0.693
-F,"home +10, 8:00 left (even teams)",,0.902
-F,"home +3, 1:00 left, home ball (even teams)",,0.838
-F,"home +3, 1:00 left, away ball (even teams)",,0.753
-F,"home -2, 0:10 left, home ball (even teams)",,0.238
+F,"tip-off, pregame home by 5",0.641,0.645
+F,"tip-off, pregame home by 12",0.807,0.811
+F,home +5 at half (even teams),,0.694
+F,"home +10, 8:00 left (even teams)",,0.903
+F,"home +3, 1:00 left, home ball (even teams)",,0.839
+F,"home +3, 1:00 left, away ball (even teams)",,0.754
+F,"home -2, 0:10 left, home ball (even teams)",,0.237
 F,tied at the horn (to OT) (even teams),,0.5
