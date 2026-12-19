@@ -1353,6 +1353,7 @@ M,2026-12-11,upcoming,"Heritage, Conyers",Meadowcreek,1,False,-5.5123,13.7537,0.
 M,2026-12-11,upcoming,Hephzibah,Josey,-1,False,-14.9263,13.3003,0.1309,51,66,Josey,0.8691,14.9263,2026-12-10,56.0,68.0,Josey,-1,True,0,0.14029708553872267,-12.0
 M,2026-12-11,upcoming,Hebron Christian,Paideia,1,False,28.9168,13.8441,0.9816,75,47,Hebron Christian,0.9816,28.9168,2026-12-10,69.0,48.0,Hebron Christian,1,True,1,0.018571385585435342,21.0
 M,2026-12-11,upcoming,Harlem,West Laurens,-1,False,16.3136,14.2889,0.8732,71,54,Harlem,0.8732,16.3136,2026-12-10,90.0,58.0,Harlem,-1,True,1,0.13559065430634826,32.0
+M,2026-12-11,upcoming,Haralson County,Holy Innocents,-1,False,-25.7102,15.062,0.0439,41,66,Holy Innocents,0.9561,25.7102,2026-12-10,49.0,77.0,Holy Innocents,-1,True,0,0.044892768890736685,-28.0
 M,2026-12-11,upcoming,Hancock Central,Jenkins County,-1,False,6.4279,15.3912,0.6619,61,54,Hancock Central,0.6619,6.4279,2026-12-10,65.0,62.0,Hancock Central,-1,True,1,0.4126407918572599,3.0
 M,2026-12-11,upcoming,Habersham Central,Loganville,-1,False,0.532,14.2749,0.5149,59,58,Habersham Central,0.5149,0.532,2026-12-10,60.0,56.0,Habersham Central,-1,True,1,0.6637825719300413,4.0
 M,2026-12-11,upcoming,Greene County,Mitchell County,1,False,5.2361,14.5431,0.6406,58,53,Greene County,0.6406,5.2361,2026-12-10,78.0,44.0,Greene County,1,True,1,0.4453500418070794,34.0
@@ -1398,6 +1399,7 @@ F,2026-12-11,upcoming,"Heritage, Conyers",Meadowcreek,1,False,64.9711,13.9804,1.
 F,2026-12-11,upcoming,Hephzibah,Josey,-1,False,-39.8824,14.0339,0.0022,33,73,Josey,0.9978,39.8824,2026-12-10,39.0,58.0,Josey,-1,True,0,0.0022024235552000394,-19.0
 F,2026-12-11,upcoming,Hebron Christian,Paideia,1,False,64.3491,14.021,1.0,76,11,Hebron Christian,1.0,64.3491,2026-12-10,71.0,26.0,Hebron Christian,1,True,1,1.000000500029089e-06,45.0
 F,2026-12-11,upcoming,Harlem,West Laurens,-1,False,-12.2078,15.604,0.217,39,51,West Laurens,0.783,12.2078,2026-12-10,55.0,57.0,West Laurens,-1,True,0,0.2446225829913339,-2.0
+F,2026-12-11,upcoming,Haralson County,Holy Innocents,-1,False,-77.1417,15.6234,0.0,10,87,Holy Innocents,1.0,77.1417,2026-12-10,4.0,92.0,Holy Innocents,-1,True,0,1.000000500029089e-06,-88.0
 F,2026-12-11,upcoming,Hancock Central,Jenkins County,-1,False,12.9586,16.2109,0.788,46,33,Hancock Central,0.788,12.9586,2026-12-10,37.0,39.0,Jenkins County,-1,False,0,1.5511690043101247,-2.0
 F,2026-12-11,upcoming,Habersham Central,Loganville,-1,False,-2.2402,14.6627,0.4393,47,50,Loganville,0.5607,2.2402,2026-12-10,41.0,43.0,Loganville,-1,True,0,0.5785692758525103,-2.0
 F,2026-12-11,upcoming,Griffin,Mary Persons,1,False,16.2151,14.8324,0.8629,51,35,Griffin,0.8629,16.2151,2026-12-10,56.0,38.0,Griffin,1,True,1,0.14745646946787522,18.0
@@ -1706,6 +1708,7 @@ M,2026-12-12,upcoming,Bainbridge,Spencer,1,False,2.8208,14.3035,0.5782,55,53,Bai
 M,2026-12-12,upcoming,Bacon County,Wheeler County,-1,False,-8.1722,15.7023,0.3014,57,66,Wheeler County,0.6986,8.1722,2026-12-11,57.0,53.0,Bacon County,-1,False,1,1.199316992789742,4.0
 M,2026-12-12,upcoming,Atlanta International,Utopian Academy,1,False,2.3761,14.7752,0.5639,60,58,Atlanta International,0.5639,2.3761,2026-12-11,50.0,41.0,Atlanta International,1,True,1,0.5728783481690007,9.0
 M,2026-12-12,upcoming,Cairo,Dougherty,-1,False,-15.4715,14.9569,0.1505,54,70,Dougherty,0.8495,15.4715,2026-12-11,45.0,62.0,Dougherty,-1,True,0,0.1631073378701503,-17.0
+M,2026-12-12,upcoming,Creekside,Lovejoy,1,False,8.5472,13.1983,0.7414,71,62,Creekside,0.7414,8.5472,2026-12-11,80.0,76.0,Creekside,1,True,1,0.29921498826550524,4.0
 M,2026-12-12,upcoming,Dade County,Ridgeland,-1,False,5.502,13.4612,0.6586,62,57,Dade County,0.6586,5.502,2026-12-11,74.0,59.0,Dade County,-1,True,1,0.4176389090398732,15.0
 M,2026-12-12,upcoming,Gordon Lee,North Murray,1,False,-16.6376,14.3732,0.1235,43,60,North Murray,0.8765,16.6376,2026-12-11,44.0,51.0,North Murray,1,True,0,0.1318185746208478,-7.0
 M,2026-12-12,upcoming,Glynn Academy,McIntosh County Academy,-1,False,8.1508,13.6735,0.7244,58,50,Glynn Academy,0.7244,8.1508,2026-12-11,67.0,60.0,Glynn Academy,-1,True,1,0.32241155297287866,7.0
@@ -1758,12 +1761,14 @@ M,2026-12-15,upcoming,Oconee County,Thomson,1,False,-11.9875,14.8602,0.2099,56,6
 M,2026-12-15,upcoming,"Northside, Columbus",Woodward Academy,1,False,-50.9812,13.2172,0.0001,36,87,Woodward Academy,0.9999,50.9812,2026-12-14,35.0,101.0,Woodward Academy,1,True,0,0.00010000500033334732,-66.0
 M,2026-12-15,upcoming,North Cobb Christian,Wesleyan,-1,False,38.2213,13.1807,0.9981,84,45,North Cobb Christian,0.9981,38.2213,2026-12-14,74.0,51.0,North Cobb Christian,-1,True,1,0.0019018072895963312,23.0
 M,2026-12-15,upcoming,North Cobb,Pope,-1,False,-6.1182,12.8537,0.317,51,57,Pope,0.683,6.1182,2026-12-14,64.0,46.0,North Cobb,-1,False,1,1.1488535051048565,18.0
+M,2026-12-15,upcoming,New Manchester,Osborne,-1,False,-8.0331,13.3581,0.2738,52,60,Osborne,0.7262,8.0331,2026-12-14,56.0,53.0,New Manchester,-1,False,1,1.2953573661277886,3.0
 M,2026-12-15,upcoming,Murray County,Sonoraville,1,False,26.1235,13.2331,0.9758,77,51,Murray County,0.9758,26.1235,2026-12-14,64.0,41.0,Murray County,1,True,1,0.024497631600400235,23.0
 M,2026-12-15,upcoming,Morrow,Newnan,1,False,-10.6078,13.1572,0.2101,51,62,Newnan,0.7899,10.6078,2026-12-14,61.0,69.0,Newnan,1,True,0,0.2358489238117636,-8.0
 M,2026-12-15,upcoming,Monroe Area,Social Circle,1,False,-2.7718,13.3714,0.4179,53,56,Social Circle,0.5821,2.7718,2026-12-14,65.0,60.0,Monroe Area,1,False,1,0.8725131095282673,5.0
 M,2026-12-15,upcoming,Miller County,Pataula Charter,1,False,2.2944,13.4327,0.5678,58,55,Miller County,0.5678,2.2944,2026-12-14,55.0,61.0,Pataula Charter,1,False,0,0.8388668349093514,-6.0
 M,2026-12-15,upcoming,Metter,Screven County,1,False,-8.1486,13.6713,0.2756,60,68,Screven County,0.7244,8.1486,2026-12-14,60.0,62.0,Screven County,1,True,0,0.3224115529728788,-2.0
 M,2026-12-15,upcoming,McIntosh,Tri-Cities,-1,False,-39.8434,13.6068,0.0017,47,87,Tri-Cities,0.9983,39.8434,2026-12-14,44.0,100.0,Tri-Cities,-1,True,0,0.0017014466397575702,-56.0
+M,2026-12-15,upcoming,Mary Persons,"Westside, Macon",1,False,32.6008,13.8125,0.9909,72,39,Mary Persons,0.9909,32.6008,2026-12-14,64.0,34.0,Mary Persons,1,True,1,0.009141657917283387,30.0
 M,2026-12-15,upcoming,Madison County,North Oconee,-1,False,-29.9981,13.2398,0.0117,39,69,North Oconee,0.9883,29.9981,2026-12-14,35.0,67.0,North Oconee,-1,True,0,0.01176898359999889,-32.0
 M,2026-12-15,upcoming,Macon County,Schley County,-1,False,11.4101,13.4567,0.8018,57,45,Macon County,0.8018,11.4101,2026-12-14,72.0,58.0,Macon County,-1,True,1,0.22089607877373052,14.0
 M,2026-12-15,upcoming,Putnam County,Washington County,-1,False,-1.3433,13.1292,0.4593,61,63,Washington County,0.5407,1.3433,2026-12-14,65.0,88.0,Washington County,-1,True,0,0.614890682594178,-23.0
@@ -1818,6 +1823,7 @@ M,2026-12-15,upcoming,Harlem,New Hampstead,-1,False,22.2989,13.2642,0.9536,74,52
 M,2026-12-15,upcoming,Hardaway,Westover,1,False,-33.8613,15.154,0.0127,28,62,Westover,0.9873,33.8613,2026-12-14,38.0,54.0,Westover,1,True,0,0.012781334364733152,-16.0
 M,2026-12-15,upcoming,Hapeville,Miller Grove,-1,False,-25.5094,13.2339,0.027,36,62,Miller Grove,0.973,25.5094,2026-12-14,47.0,57.0,Miller Grove,-1,True,0,0.027371196796132015,-10.0
 M,2026-12-15,upcoming,Hancock Central,Twiggs County,1,False,42.1107,14.0045,0.9987,82,40,Hancock Central,0.9987,42.1107,2026-12-14,82.0,52.0,Hancock Central,1,True,1,0.0013008457330480694,30.0
+M,2026-12-15,upcoming,Hillgrove,Pebblebrook,0,True,18.0895,13.2709,0.9136,73,55,Hillgrove,0.9136,18.0895,2026-12-14,93.0,74.0,Hillgrove,0,True,1,0.09036244008039132,19.0
 M,2026-12-15,upcoming,Dooly County,Irwin County,-1,False,11.0065,13.1674,0.7984,70,59,Dooly County,0.7984,11.0065,2026-12-14,70.0,73.0,Irwin County,-1,False,0,1.6014697427849236,-3.0
 M,2026-12-15,upcoming,Decatur,Meadowcreek,1,False,7.1454,13.043,0.7081,53,46,Decatur,0.7081,7.1454,2026-12-14,47.0,37.0,Decatur,1,True,1,0.34516995232440884,10.0
 M,2026-12-15,upcoming,Crisp County,Hawkinsville,-1,False,8.9459,14.2084,0.7355,66,57,Crisp County,0.7355,8.9459,2026-12-14,69.0,64.0,Crisp County,-1,True,1,0.30720473894064476,5.0
@@ -1837,6 +1843,7 @@ F,2026-12-15,upcoming,Dutchtown,Jonesboro,1,False,11.7933,13.5851,0.8073,51,39,D
 F,2026-12-15,upcoming,Dunwoody,Shiloh,-1,False,-8.7755,13.3977,0.2562,39,47,Shiloh,0.7438,8.7755,2026-12-14,37.0,39.0,Shiloh,-1,True,0,0.29598309749116736,-2.0
 F,2026-12-15,upcoming,Dublin,Wheeler County,-1,False,23.7257,14.9454,0.9438,55,32,Dublin,0.9438,23.7257,2026-12-14,60.0,37.0,Dublin,-1,True,1,0.05784099968984994,23.0
 F,2026-12-15,upcoming,Druid Hills,Tucker,-1,False,-31.9334,13.7186,0.01,24,56,Tucker,0.99,31.9334,2026-12-14,23.0,61.0,Tucker,-1,True,0,0.01005033585350145,-38.0
+F,2026-12-15,upcoming,Drew Charter School,"Mt. Zion, Jonesboro",1,False,3.8326,13.8025,0.6094,43,39,Drew Charter School,0.6094,3.8326,2026-12-14,55.0,59.0,"Mt. Zion, Jonesboro",1,False,0,0.9400712605395586,-4.0
 F,2026-12-15,upcoming,Dooly County,Irwin County,-1,False,-13.7505,13.7451,0.1586,32,46,Irwin County,0.8414,13.7505,2026-12-14,23.0,42.0,Irwin County,-1,True,0,0.1726881078257165,-19.0
 F,2026-12-15,upcoming,Decatur,Meadowcreek,1,False,75.1565,13.4004,1.0,85,10,Decatur,1.0,75.1565,2026-12-14,59.0,3.0,Decatur,1,True,1,1.000000500029089e-06,56.0
 F,2026-12-15,upcoming,Gilmer,Northwest Whitfield,-1,False,7.2771,14.079,0.6974,48,41,Gilmer,0.6974,7.2771,2026-12-14,47.0,42.0,Gilmer,-1,True,1,0.36039614474058623,5.0
@@ -1848,6 +1855,7 @@ F,2026-12-15,upcoming,KIPP Atlanta Collegiate,Therrell,-1,False,-6.1386,14.0721,
 F,2026-12-15,upcoming,"Johnson, Savannah",Tattnall County,1,False,-37.1057,15.2995,0.0076,24,61,Tattnall County,0.9924,37.1057,2026-12-14,15.0,76.0,Tattnall County,1,True,0,0.007629027164491163,-61.0
 F,2026-12-15,upcoming,Jeff Davis,Montgomery County,-1,False,37.2849,14.083,0.9959,54,17,Jeff Davis,0.9959,37.2849,2026-12-14,62.0,16.0,Jeff Davis,-1,True,1,0.004108428044543191,46.0
 F,2026-12-15,upcoming,Islands,Toombs County,-1,False,-50.8702,14.3157,0.0002,14,65,Toombs County,0.9998,50.8702,2026-12-14,26.0,64.0,Toombs County,-1,True,0,0.0002000200026670447,-38.0
+F,2026-12-15,upcoming,Hillgrove,Pebblebrook,0,True,35.0655,13.4572,0.9954,67,32,Hillgrove,0.9954,35.0655,2026-12-14,67.0,24.0,Hillgrove,0,True,1,0.004610612557683294,43.0
 F,2026-12-15,upcoming,"Heritage, Conyers","Lakeside, DeKalb",-1,False,-25.9992,13.4338,0.0265,35,61,"Lakeside, DeKalb",0.9735,25.9992,2026-12-14,29.0,57.0,"Lakeside, DeKalb",-1,True,0,0.026857454169882642,-28.0
 F,2026-12-15,upcoming,"Heritage, Catoosa",Pickens,-1,False,8.8798,13.6732,0.742,45,36,"Heritage, Catoosa",0.742,8.8798,2026-12-14,34.0,30.0,"Heritage, Catoosa",-1,True,1,0.2984060358147566,4.0
 F,2026-12-15,upcoming,Hephzibah,Jefferson County,1,False,17.5856,14.5801,0.8861,56,38,Hephzibah,0.8861,17.5856,2026-12-14,60.0,23.0,Hephzibah,1,True,1,0.12092546792888033,37.0
@@ -1856,6 +1864,7 @@ F,2026-12-15,upcoming,Harlem,New Hampstead,-1,False,20.5281,14.6878,0.9189,51,30
 F,2026-12-15,upcoming,Hardaway,Westover,1,False,8.3818,14.9123,0.713,51,42,Hardaway,0.713,8.3818,2026-12-14,66.0,42.0,Hardaway,1,True,1,0.33827385856784115,24.0
 F,2026-12-15,upcoming,Hapeville,Miller Grove,1,False,-18.5186,13.7017,0.0883,31,50,Miller Grove,0.9117,18.5186,2026-12-14,16.0,56.0,Miller Grove,1,True,0,0.09244429039128002,-40.0
 F,2026-12-15,upcoming,Hancock Central,Twiggs County,1,False,28.2851,16.0475,0.961,54,26,Hancock Central,0.961,28.2851,2026-12-14,58.0,29.0,Hancock Central,1,True,1,0.0397808700118446,29.0
+F,2026-12-15,upcoming,Habersham Central,Jackson County,1,False,8.979,13.776,0.7427,55,46,Habersham Central,0.7427,8.979,2026-12-14,62.0,44.0,Habersham Central,1,True,1,0.2974630843068863,18.0
 F,2026-12-15,upcoming,Griffin,McDonough,1,False,32.1251,13.507,0.9913,63,31,Griffin,0.9913,32.1251,2026-12-14,76.0,19.0,Griffin,1,True,1,0.008738065943285299,57.0
 F,2026-12-15,upcoming,Greene County,Manchester,-1,False,-19.9853,18.3682,0.1383,32,52,Manchester,0.8617,19.9853,2026-12-14,26.0,58.0,Manchester,-1,True,0,0.14884809673641589,-32.0
 F,2026-12-15,upcoming,Glenn Hills,Washington-Wilkes,-1,False,-62.2844,13.9325,0.0,10,72,Washington-Wilkes,1.0,62.2844,2026-12-14,11.0,87.0,Washington-Wilkes,-1,True,0,1.000000500029089e-06,-76.0
@@ -1874,6 +1883,7 @@ F,2026-12-15,upcoming,Baldwin,Spalding,1,False,46.8433,14.3202,0.9995,74,27,Bald
 F,2026-12-15,upcoming,Bacon County,Pierce County,-1,False,12.0491,13.8709,0.8075,51,39,Bacon County,0.8075,12.0491,2026-12-14,51.0,12.0,Bacon County,-1,True,1,0.21381222388532545,39.0
 F,2026-12-15,upcoming,Atlanta International,Elite Scholars Academy,1,False,2.6354,14.3941,0.5726,44,41,Atlanta International,0.5726,2.6354,2026-12-14,26.0,38.0,Elite Scholars Academy,1,False,0,0.8500349360970898,-12.0
 F,2026-12-15,upcoming,Armuchee,Pepperell,-1,False,14.8823,14.2516,0.8518,53,38,Armuchee,0.8518,14.8823,2026-12-14,56.0,20.0,Armuchee,-1,True,1,0.16040352149302395,36.0
+F,2026-12-15,upcoming,Arabia Mountain,Drew,1,False,-13.5872,13.5821,0.1586,37,50,Drew,0.8414,13.5872,2026-12-14,47.0,62.0,Drew,1,True,0,0.1726881078257165,-15.0
 F,2026-12-15,upcoming,Apalachee,Cedar Shoals,-1,False,-12.2009,13.9332,0.1906,39,51,Cedar Shoals,0.8094,12.2009,2026-12-14,26.0,48.0,Cedar Shoals,-1,True,0,0.21146204654037185,-22.0
 F,2026-12-15,upcoming,Alpharetta,Denmark,1,False,-20.3367,13.4346,0.065,32,53,Denmark,0.935,20.3367,2026-12-14,17.0,56.0,Denmark,1,True,0,0.06720874969344999,-39.0
 F,2026-12-15,upcoming,Allatoona,Cedartown,-1,False,-14.5102,13.9821,0.1497,35,50,Cedartown,0.8503,14.5102,2026-12-14,43.0,55.0,Cedartown,-1,True,0,0.16216605059039016,-12.0
@@ -1920,6 +1930,7 @@ F,2026-12-15,upcoming,Monroe Area,Social Circle,1,False,7.2841,13.7959,0.7012,44
 F,2026-12-15,upcoming,Miller County,Pataula Charter,1,False,59.009,14.3221,1.0,76,17,Miller County,1.0,59.009,2026-12-14,81.0,10.0,Miller County,1,True,1,1.000000500029089e-06,71.0
 F,2026-12-15,upcoming,Metter,Screven County,1,False,5.9725,14.3605,0.6613,59,53,Metter,0.6613,5.9725,2026-12-14,65.0,74.0,Screven County,1,False,0,1.082640519158411,-9.0
 F,2026-12-15,upcoming,McIntosh,Tri-Cities,-1,False,-26.7555,14.0363,0.0283,38,65,Tri-Cities,0.9717,26.7555,2026-12-14,34.0,67.0,Tri-Cities,-1,True,0,0.02870816413674374,-33.0
+F,2026-12-15,upcoming,Mary Persons,"Westside, Macon",1,False,4.2654,14.2472,0.6177,51,47,Mary Persons,0.6177,4.2654,2026-12-14,39.0,50.0,"Westside, Macon",1,False,0,0.96154963827977,-11.0
 F,2026-12-15,upcoming,Madison County,North Oconee,-1,False,-38.316,13.7447,0.0027,26,65,North Oconee,0.9973,38.316,2026-12-14,37.0,56.0,North Oconee,-1,True,0,0.002703651574314823,-19.0
 F,2026-12-15,upcoming,Macon County,Schley County,-1,False,3.7327,13.9975,0.6051,44,40,Macon County,0.6051,3.7327,2026-12-14,48.0,45.0,Macon County,-1,True,1,0.5023615453538613,3.0
 F,2026-12-15,upcoming,Lowndes,Tift County,-1,False,-9.2917,13.5428,0.2463,46,55,Tift County,0.7537,9.2917,2026-12-14,48.0,51.0,Tift County,-1,True,0,0.2827608681327128,-3.0
@@ -1956,6 +1967,7 @@ M,2026-12-15,upcoming,Baldwin,Spalding,1,False,-5.011,13.354,0.3537,60,65,Spaldi
 M,2026-12-15,upcoming,Bacon County,Pierce County,-1,False,6.2728,13.4204,0.6799,61,55,Bacon County,0.6799,6.2728,2026-12-14,74.0,46.0,Bacon County,-1,True,1,0.38580955044972315,28.0
 M,2026-12-15,upcoming,Atlanta International,Elite Scholars Academy,1,False,-11.0395,13.8126,0.2121,50,61,Elite Scholars Academy,0.7879,11.0395,2026-12-14,59.0,44.0,Atlanta International,1,False,1,1.5506974174115002,15.0
 M,2026-12-15,upcoming,Armuchee,Pepperell,-1,False,8.7286,13.6657,0.7385,57,48,Armuchee,0.7385,8.7286,2026-12-14,58.0,52.0,Armuchee,-1,True,1,0.3031341770107025,6.0
+M,2026-12-15,upcoming,Arabia Mountain,Drew,1,False,-6.4175,12.9733,0.3104,52,59,Drew,0.6896,6.4175,2026-12-14,62.0,51.0,Arabia Mountain,1,False,1,1.1698934906730734,11.0
 M,2026-12-15,upcoming,Apalachee,Cedar Shoals,-1,False,4.5281,12.945,0.6368,55,50,Apalachee,0.6368,4.5281,2026-12-14,51.0,41.0,Apalachee,-1,True,1,0.45129964445196374,10.0
 M,2026-12-15,upcoming,"Carver, Atlanta",Redan,1,False,-22.7291,12.9983,0.0402,46,69,Redan,0.9598,22.7291,2026-12-14,40.0,84.0,Redan,1,True,0,0.04103034955799192,-44.0
 M,2026-12-15,upcoming,Allatoona,Cedartown,-1,False,15.3077,12.9984,0.8805,64,49,Allatoona,0.8805,15.3077,2026-12-14,77.0,38.0,Allatoona,-1,True,1,0.12726535104587627,39.0
@@ -1985,13 +1997,19 @@ M,2026-12-15,upcoming,Alcovy,Chamblee,-1,False,-27.707,12.6996,0.0146,51,79,Cham
 M,2026-12-15,upcoming,Adairsville,North Paulding,1,False,-16.083,13.1807,0.1112,54,70,North Paulding,0.8888,16.083,2026-12-14,67.0,85.0,North Paulding,1,True,0,0.11788304065671677,-18.0
 M,2026-12-15,upcoming,ACE Charter,Jasper County,-1,False,10.8266,14.5057,0.7723,61,50,ACE Charter,0.7723,10.8266,2026-12-14,55.0,50.0,ACE Charter,-1,True,1,0.25838220340691886,5.0
 M,2026-12-15,upcoming,Brooks County,Valdosta,1,False,-31.6754,12.9124,0.0071,47,78,Valdosta,0.9929,31.6754,2026-12-14,31.0,79.0,Valdosta,1,True,0,0.007125324942588627,-48.0
+F,2026-12-16,upcoming,Southwest,"Westside, Macon",1,False,10.2306,13.7843,0.771,58,48,Southwest,0.771,10.2306,2026-12-15,69.0,37.0,Southwest,1,True,1,0.26006690541880756,32.0
 F,2026-12-16,upcoming,Jordan,Pike County,1,False,-50.7859,13.8289,0.0001,12,63,Pike County,0.9999,50.7859,2026-12-15,20.0,66.0,Pike County,1,True,0,0.00010000500033334732,-46.0
 F,2026-12-16,upcoming,East Hall,Monroe Area,-1,False,-3.3846,13.6766,0.4023,41,44,Monroe Area,0.5977,3.3846,2026-12-15,40.0,38.0,East Hall,-1,False,1,0.9105572000263945,2.0
 F,2026-12-16,upcoming,"Central, Talbotton",Houston County,-1,False,-9.1289,13.4746,0.249,40,49,Houston County,0.751,9.1289,2026-12-15,44.0,46.0,Houston County,-1,True,0,0.28634962721800233,-2.0
+M,2026-12-16,upcoming,Southwest,"Westside, Macon",1,False,37.9583,13.134,0.9981,83,45,Southwest,0.9981,37.9583,2026-12-15,79.0,41.0,Southwest,1,True,1,0.0019018072895963312,38.0
 M,2026-12-16,upcoming,Jordan,Pike County,1,False,12.9141,13.3623,0.8331,56,43,Jordan,0.8331,12.9141,2026-12-15,55.0,41.0,Jordan,1,True,1,0.18260159600127354,14.0
 M,2026-12-16,upcoming,East Hall,Monroe Area,-1,False,9.7779,13.2393,0.7699,71,61,East Hall,0.7699,9.7779,2026-12-15,72.0,80.0,Monroe Area,-1,False,0,1.469241281940817,-8.0
 M,2026-12-17,upcoming,Atlanta International,Weber School,-1,False,-12.9229,12.8588,0.1575,55,68,Weber School,0.8425,12.9229,2026-12-16,57.0,55.0,Atlanta International,-1,False,1,1.8483298207164494,2.0
+M,2026-12-17,upcoming,Berrien,Worth County,1,False,-24.6302,12.7327,0.0265,44,68,Worth County,0.9735,24.6302,2026-12-16,42.0,63.0,Worth County,1,True,0,0.026857454169882642,-21.0
+M,2026-12-17,upcoming,Bowdon,Lithia Springs,1,False,9.7774,14.3768,0.7518,60,50,Bowdon,0.7518,9.7774,2026-12-16,60.0,54.0,Bowdon,1,True,1,0.2852849478520594,6.0
 M,2026-12-17,upcoming,Calhoun,Coosa,0,True,40.6958,13.2921,0.9989,81,41,Calhoun,0.9989,40.6958,2026-12-16,92.0,27.0,Calhoun,0,True,1,0.0011006054440330039,65.0
+M,2026-12-17,upcoming,"Central, Carroll",Villa Rica,1,False,-25.1053,13.243,0.029,42,67,Villa Rica,0.971,25.1053,2026-12-16,58.0,64.0,Villa Rica,1,True,0,0.029428810690812168,-6.0
+M,2026-12-17,upcoming,Drew Charter School,Washington,-1,False,4.2132,12.985,0.6272,50,46,Drew Charter School,0.6272,4.2132,2026-12-16,48.0,35.0,Drew Charter School,-1,True,1,0.46648980994593897,13.0
 M,2026-12-17,upcoming,Gordon Lee,Northwest Whitfield,1,False,-10.2296,13.3458,0.2217,48,58,Northwest Whitfield,0.7783,10.2296,2026-12-16,30.0,72.0,Northwest Whitfield,1,True,0,0.2506432250167946,-42.0
 M,2026-12-17,upcoming,Haralson County,"Mt. Zion, Carroll",-1,False,27.2105,13.8433,0.9753,72,45,Haralson County,0.9753,27.2105,2026-12-16,67.0,44.0,Haralson County,-1,True,1,0.02501016300416776,23.0
 M,2026-12-17,upcoming,Harrison,"Woodland, Cartersville",-1,False,18.5011,12.684,0.9277,65,47,Harrison,0.9277,18.5011,2026-12-16,57.0,41.0,Harrison,-1,True,1,0.07504687432291127,16.0
@@ -1999,12 +2017,108 @@ M,2026-12-17,upcoming,"Jackson, Atlanta",Lithonia,1,False,12.4606,12.9784,0.8315
 M,2026-12-17,upcoming,Marietta,South Cobb,-1,False,20.4644,13.0117,0.9421,66,45,Marietta,0.9421,20.4644,2026-12-16,60.0,50.0,Marietta,-1,True,1,0.05964385292751493,10.0
 M,2026-12-17,upcoming,Model,Pepperell,0,True,49.3372,14.0338,0.9998,84,35,Model,0.9998,49.3372,2026-12-16,74.0,43.0,Model,0,True,1,0.0002000200026670447,31.0
 M,2026-12-17,upcoming,Rockmart,Rome,0,True,9.3817,13.419,0.7578,64,55,Rockmart,0.7578,9.3817,2026-12-16,57.0,48.0,Rockmart,0,True,1,0.27733578039763657,9.0
+M,2026-12-17,upcoming,Stone Mountain,Westminster,1,False,-33.2319,12.9645,0.0052,44,77,Westminster,0.9948,33.2319,2026-12-16,37.0,78.0,Westminster,1,True,0,0.005213567052887434,-41.0
+F,2026-12-17,upcoming,Stone Mountain,Westminster,1,False,-34.6596,13.7277,0.0058,21,56,Westminster,0.9942,34.6596,2026-12-16,27.0,56.0,Westminster,1,True,0,0.005816885321564851,-29.0
 F,2026-12-17,upcoming,Rockmart,Rome,0,True,7.9328,13.6584,0.7193,48,40,Rockmart,0.7193,7.9328,2026-12-16,45.0,47.0,Rome,0,False,0,1.2704687956143004,-2.0
+F,2026-12-17,upcoming,Marietta,South Cobb,-1,False,44.332,13.778,0.9994,70,26,Marietta,0.9994,44.332,2026-12-16,69.0,27.0,Marietta,-1,True,1,0.0006001800720324606,42.0
 F,2026-12-17,upcoming,Armuchee,Coosa,0,True,40.9307,13.583,0.9987,63,22,Armuchee,0.9987,40.9307,2026-12-16,66.0,26.0,Armuchee,0,True,1,0.0013008457330480694,40.0
 F,2026-12-17,upcoming,Atlanta International,Weber School,1,False,-6.7164,13.994,0.3156,37,43,Weber School,0.6844,6.7164,2026-12-16,42.0,56.0,Weber School,1,True,0,0.37921273696409863,-14.0
+F,2026-12-17,upcoming,Berrien,Worth County,1,False,-17.8674,13.4428,0.0919,34,52,Worth County,0.9081,17.8674,2026-12-16,31.0,39.0,Worth County,1,True,0,0.09640077428635438,-8.0
+F,2026-12-17,upcoming,Bowdon,Lithia Springs,1,False,45.2327,14.7288,0.9989,68,23,Bowdon,0.9989,45.2327,2026-12-16,69.0,15.0,Bowdon,1,True,1,0.0011006054440330039,54.0
 F,2026-12-17,upcoming,Calhoun,Pepperell,0,True,12.7056,13.9402,0.819,52,39,Calhoun,0.819,12.7056,2026-12-16,61.0,18.0,Calhoun,0,True,1,0.1996711951290677,43.0
+F,2026-12-17,upcoming,"Central, Carroll",Villa Rica,0,True,-6.7905,14.0435,0.3144,47,53,Villa Rica,0.6856,6.7905,2026-12-16,49.0,75.0,Villa Rica,0,True,0,0.37746091169856705,-26.0
+F,2026-12-17,upcoming,Drew Charter School,Washington,-1,False,24.8579,13.3342,0.9689,55,30,Drew Charter School,0.9689,24.8579,2026-12-16,48.0,22.0,Drew Charter School,-1,True,1,0.03159387159117863,26.0
 F,2026-12-17,upcoming,Gordon Lee,Northwest Whitfield,1,False,-3.4909,13.936,0.4011,43,47,Northwest Whitfield,0.5989,3.4909,2026-12-16,31.0,33.0,Northwest Whitfield,1,True,0,0.5126606397117204,-2.0
 F,2026-12-17,upcoming,Haralson County,"Mt. Zion, Carroll",-1,False,-3.1559,14.2237,0.4122,37,40,"Mt. Zion, Carroll",0.5878,3.1559,2026-12-16,18.0,41.0,"Mt. Zion, Carroll",-1,True,0,0.5313685249973201,-23.0
 F,2026-12-17,upcoming,Harrison,"Woodland, Cartersville",-1,False,12.3941,13.2841,0.8246,45,33,Harrison,0.8246,12.3941,2026-12-16,51.0,19.0,Harrison,-1,True,1,0.19285685870933741,32.0
 F,2026-12-17,upcoming,"Jackson, Atlanta",Lithonia,1,False,-15.7359,14.2349,0.1345,35,51,Lithonia,0.8655,15.7359,2026-12-16,36.0,49.0,Lithonia,1,True,0,0.14444790436587318,-13.0
 F,2026-12-17,upcoming,Locust Grove,Perry,-1,False,-20.1596,13.4394,0.0668,35,56,Perry,0.9332,20.1596,2026-12-16,36.0,54.0,Perry,-1,True,0,0.06913573883486211,-18.0
+M,2026-12-18,upcoming,Sonoraville,"Woodland, Cartersville",0,True,-0.0969,12.8182,0.497,62,63,"Woodland, Cartersville",0.503,0.0969,2026-12-17,67.0,62.0,Sonoraville,0,False,1,0.6991652528855083,5.0
+M,2026-12-18,upcoming,Richmond Hill,Ware County,1,False,-9.1051,13.1722,0.2447,52,61,Ware County,0.7553,9.1051,2026-12-17,54.0,58.0,Ware County,1,True,0,0.2806402576627348,-4.0
+M,2026-12-18,upcoming,Pataula Charter,Stewart County,1,False,-9.4642,13.1684,0.2362,52,61,Stewart County,0.7638,9.4642,2026-12-17,33.0,56.0,Stewart County,1,True,0,0.26944930419072116,-23.0
+M,2026-12-18,upcoming,North Forsyth,North Hall,1,False,20.6454,12.8934,0.9453,70,50,North Forsyth,0.9453,20.6454,2026-12-17,62.0,65.0,North Hall,1,False,0,2.905891569554202,-3.0
+M,2026-12-18,upcoming,Newton,North Gwinnett,-1,False,1.2386,12.9096,0.5382,61,60,Newton,0.5382,1.2386,2026-12-17,62.0,56.0,Newton,-1,True,1,0.6195250406893316,6.0
+M,2026-12-18,upcoming,Montgomery County,Telfair County,-1,False,-6.4704,13.8209,0.3198,61,67,Telfair County,0.6802,6.4704,2026-12-17,70.0,77.0,Telfair County,-1,True,0,0.3853684064090419,-7.0
+M,2026-12-18,upcoming,Mill Creek,Woodstock,0,True,-1.4469,12.6753,0.4546,55,57,Woodstock,0.5454,1.4469,2026-12-17,70.0,76.0,Woodstock,0,True,0,0.606235808570649,-6.0
+M,2026-12-18,upcoming,Metter,Swainsboro,-1,False,-14.9146,14.2339,0.1474,51,66,Swainsboro,0.8526,14.9146,2026-12-17,44.0,69.0,Swainsboro,-1,True,0,0.15946477465102707,-25.0
+M,2026-12-18,upcoming,Oconee County,Winder-Barrow,1,False,-7.0958,12.9241,0.2915,56,63,Winder-Barrow,0.7085,7.0958,2026-12-17,48.0,52.0,Winder-Barrow,1,True,0,0.3446052198514019,-4.0
+M,2026-12-18,upcoming,Mays,Tucker,1,False,1.2135,12.737,0.538,66,65,Mays,0.538,1.2135,2026-12-17,68.0,73.0,Tucker,1,False,0,0.7721903879003983,-5.0
+M,2026-12-18,upcoming,Flowery Branch,Madison County,-1,False,6.9289,13.0986,0.7016,61,54,Flowery Branch,0.7016,6.9289,2026-12-17,56.0,55.0,Flowery Branch,-1,True,1,0.3543918379241638,1.0
+M,2026-12-18,upcoming,Etowah,West Forsyth,1,False,4.5985,12.8986,0.6393,63,58,Etowah,0.6393,4.5985,2026-12-17,48.0,61.0,West Forsyth,1,False,0,1.0197086910726436,-13.0
+M,2026-12-18,upcoming,Greene County,Warren County,1,False,2.9972,13.314,0.5891,63,60,Greene County,0.5891,2.9972,2026-12-17,55.0,66.0,Warren County,1,False,0,0.8894054030927728,-11.0
+M,2026-12-18,upcoming,East Forsyth,North Oconee,-1,False,-16.6928,12.839,0.0968,48,65,North Oconee,0.9032,16.6928,2026-12-17,52.0,88.0,North Oconee,-1,True,0,0.10181126614668479,-36.0
+M,2026-12-18,upcoming,Early County,Seminole County,1,False,8.6092,12.8915,0.7479,54,46,Early County,0.7479,8.6092,2026-12-17,56.0,41.0,Early County,1,True,1,0.29048599978451517,15.0
+M,2026-12-18,upcoming,Dougherty,Hardaway,1,False,38.9441,14.5596,0.9963,72,33,Dougherty,0.9963,38.9441,2026-12-17,83.0,41.0,Dougherty,1,True,1,0.003706861931326512,42.0
+M,2026-12-18,upcoming,Discovery,Sequoyah,-1,False,-10.2433,12.6832,0.2097,56,66,Sequoyah,0.7903,10.2433,2026-12-17,70.0,82.0,Sequoyah,-1,True,0,0.2353426587712074,-12.0
+M,2026-12-18,upcoming,Marion County,Taylor County,1,False,-6.6514,13.3467,0.3091,53,60,Taylor County,0.6909,6.6514,2026-12-17,46.0,60.0,Taylor County,1,True,0,0.36976018348738776,-14.0
+M,2026-12-18,upcoming,Landmark Christian,Trinity Christian,1,False,8.257,12.9498,0.7381,63,55,Landmark Christian,0.7381,8.257,2026-12-17,71.0,58.0,Landmark Christian,1,True,1,0.3036759622061304,13.0
+M,2026-12-18,upcoming,Lamar County,Pike County,1,False,33.873,13.5098,0.9939,72,39,Lamar County,0.9939,33.873,2026-12-17,86.0,38.0,Lamar County,1,True,1,0.006118681008177177,48.0
+M,2026-12-18,upcoming,Kell,Sprayberry,-1,False,2.5238,12.671,0.5789,58,56,Kell,0.5789,2.5238,2026-12-17,62.0,58.0,Kell,-1,True,1,0.5466255278971782,4.0
+M,2026-12-18,upcoming,Jeff Davis,Wheeler County,1,False,11.2942,13.6098,0.7967,64,53,Jeff Davis,0.7967,11.2942,2026-12-17,62.0,54.0,Jeff Davis,1,True,1,0.22727708259581675,8.0
+M,2026-12-18,upcoming,Islands,New Hampstead,0,True,1.0278,12.8774,0.5318,54,53,Islands,0.5318,1.0278,2026-12-17,47.0,52.0,New Hampstead,0,False,0,0.7588597239253267,-5.0
+M,2026-12-18,upcoming,Irwin County,Turner County,-1,False,-32.2478,12.9563,0.0064,47,80,Turner County,0.9936,32.2478,2026-12-17,55.0,75.0,Turner County,-1,True,0,0.006420567802922695,-20.0
+M,2026-12-18,upcoming,Hughes,Newnan,-1,False,-1.4505,13.2114,0.4563,60,61,Newnan,0.5437,1.4505,2026-12-17,52.0,57.0,Newnan,-1,True,0,0.6093576548302619,-5.0
+M,2026-12-18,upcoming,Howard,Mary Persons,-1,False,-21.3855,13.4613,0.0561,39,60,Mary Persons,0.9439,21.3855,2026-12-17,31.0,63.0,Mary Persons,-1,True,0,0.057735050651238365,-32.0
+M,2026-12-18,upcoming,Decatur,"Lakeside, DeKalb",1,False,17.8468,12.7652,0.919,62,44,Decatur,0.919,17.8468,2026-12-17,68.0,36.0,Decatur,1,True,1,0.08446915662644996,32.0
+M,2026-12-18,upcoming,Cross Creek,Rockdale County,1,False,15.0825,13.2387,0.8727,67,52,Cross Creek,0.8727,15.0825,2026-12-17,65.0,62.0,Cross Creek,1,True,1,0.1361634248128714,3.0
+M,2026-12-18,upcoming,Crawford County,Schley County,1,False,-14.4174,13.0327,0.1343,51,65,Schley County,0.8657,14.4174,2026-12-17,35.0,52.0,Schley County,1,True,0,0.14421685076040894,-17.0
+F,2026-12-18,upcoming,Greene County,Warren County,1,False,3.6449,14.1737,0.6015,49,46,Greene County,0.6015,3.6449,2026-12-17,58.0,41.0,Greene County,1,True,1,0.5083287435674034,17.0
+F,2026-12-18,upcoming,Flowery Branch,Madison County,-1,False,-39.5805,13.5152,0.0017,19,59,Madison County,0.9983,39.5805,2026-12-17,31.0,64.0,Madison County,-1,True,0,0.0017014466397575702,-33.0
+F,2026-12-18,upcoming,East Forsyth,North Oconee,-1,False,-37.7196,13.4447,0.0025,31,69,North Oconee,0.9975,37.7196,2026-12-17,19.0,83.0,North Oconee,-1,True,0,0.002503130218118477,-64.0
+F,2026-12-18,upcoming,Early County,Seminole County,1,False,33.6685,13.4466,0.9939,58,24,Early County,0.9939,33.6685,2026-12-17,57.0,13.0,Early County,1,True,1,0.006118681008177177,44.0
+F,2026-12-18,upcoming,Eagles Landing Christian,South Gwinnett,1,False,-16.4448,13.2061,0.1065,41,58,South Gwinnett,0.8935,16.4448,2026-12-17,40.0,71.0,South Gwinnett,1,True,0,0.11260894438265437,-31.0
+F,2026-12-18,upcoming,Dougherty,Hardaway,1,False,-5.3135,14.1144,0.3533,48,54,Hardaway,0.6467,5.3135,2026-12-17,38.0,69.0,Hardaway,1,True,0,0.4358727705295899,-31.0
+F,2026-12-18,upcoming,Decatur,"Lakeside, DeKalb",1,False,-15.2034,13.1167,0.1232,35,50,"Lakeside, DeKalb",0.8768,15.2034,2026-12-17,63.0,50.0,Decatur,1,False,1,2.0939462278827174,13.0
+F,2026-12-18,upcoming,Lovejoy,Morrow,-1,False,-60.5734,13.4963,0.0,16,77,Morrow,1.0,60.5734,2026-12-17,0.0,15.0,Morrow,-1,True,0,1.000000500029089e-06,-15.0
+F,2026-12-18,upcoming,Landmark Christian,Trinity Christian,1,False,-8.4142,13.5269,0.267,44,53,Trinity Christian,0.733,8.4142,2026-12-17,44.0,70.0,Trinity Christian,1,True,0,0.3106095770954856,-26.0
+F,2026-12-18,upcoming,Lamar County,Pike County,1,False,22.4627,13.9516,0.9463,58,36,Lamar County,0.9463,22.4627,2026-12-17,59.0,42.0,Lamar County,1,True,1,0.05519563546795001,17.0
+F,2026-12-18,upcoming,Hughes,Newnan,-1,False,26.4722,13.7514,0.9729,62,35,Hughes,0.9729,26.4722,2026-12-17,43.0,36.0,Hughes,-1,True,1,0.02747397700075509,7.0
+F,2026-12-18,upcoming,Howard,Mary Persons,-1,False,-7.2653,13.7698,0.2989,38,45,Mary Persons,0.7011,7.2653,2026-12-17,35.0,23.0,Howard,-1,False,1,1.207646209692245,12.0
+F,2026-12-18,upcoming,Hiram,Roswell,0,True,-3.5591,13.1843,0.3936,42,46,Roswell,0.6064,3.5591,2026-12-17,28.0,42.0,Roswell,0,True,0,0.500215444653975,-14.0
+F,2026-12-18,upcoming,Heard County,White County,0,True,-11.7878,15.7264,0.2268,49,60,White County,0.7732,11.7878,2026-12-17,50.0,45.0,Heard County,0,False,1,1.48368670712854,5.0
+F,2026-12-18,upcoming,Cross Creek,Rockdale County,1,False,31.0846,13.6701,0.9885,57,26,Cross Creek,0.9885,31.0846,2026-12-17,65.0,6.0,Cross Creek,1,True,1,0.011566636371465405,59.0
+F,2026-12-18,upcoming,Commerce,Rabun County,-1,False,-3.1324,14.0741,0.4119,47,51,Rabun County,0.5881,3.1324,2026-12-17,50.0,48.0,Commerce,-1,False,1,0.8869746775401021,2.0
+F,2026-12-18,upcoming,Bowdon,Northgate,1,False,7.159,14.9335,0.6842,50,43,Bowdon,0.6842,7.159,2026-12-17,47.0,44.0,Bowdon,1,True,1,0.3795050064386327,3.0
+F,2026-12-18,upcoming,Blessed Trinity,Johns Creek,-1,False,4.2767,13.615,0.6233,47,42,Blessed Trinity,0.6233,4.2767,2026-12-17,49.0,51.0,Johns Creek,-1,False,0,0.9763061642841415,-2.0
+F,2026-12-18,upcoming,Berkmar,Seckinger,1,False,-21.7176,13.08,0.0484,33,55,Seckinger,0.9516,21.7176,2026-12-17,19.0,46.0,Seckinger,1,True,0,0.04961050055333444,-27.0
+F,2026-12-18,upcoming,Banks County,Oglethorpe County,1,False,24.3297,13.4506,0.9648,56,32,Banks County,0.9648,24.3297,2026-12-17,62.0,30.0,Banks County,1,True,1,0.03583445300921607,32.0
+F,2026-12-18,upcoming,Brooks County,Worth County,1,False,-4.8217,13.3135,0.3586,44,49,Worth County,0.6414,4.8217,2026-12-17,43.0,51.0,Worth County,1,True,0,0.44410199172308257,-8.0
+F,2026-12-18,upcoming,Atlanta Classical,Haralson County,-1,False,-11.3372,14.4353,0.2161,30,42,Haralson County,0.7839,11.3372,2026-12-17,27.0,39.0,Haralson County,-1,True,0,0.2434738177874605,-12.0
+F,2026-12-18,upcoming,Athens Academy,Providence Christian,-1,False,21.1432,13.6459,0.9394,62,41,Athens Academy,0.9394,21.1432,2026-12-17,63.0,38.0,Athens Academy,-1,True,1,0.06251390538924231,25.0
+F,2026-12-18,upcoming,Archer,Dacula,-1,False,14.2345,13.213,0.8593,57,42,Archer,0.8593,14.2345,2026-12-17,43.0,41.0,Archer,-1,True,1,0.15163717466295976,2.0
+F,2026-12-18,upcoming,Crawford County,Schley County,1,False,-27.7739,13.3867,0.019,27,55,Schley County,0.981,27.7739,2026-12-17,26.0,47.0,Schley County,1,True,0,0.019182819416773987,-21.0
+F,2026-12-18,upcoming,Coffee,Lowndes,-1,False,27.1489,13.5315,0.9776,64,37,Coffee,0.9776,27.1489,2026-12-17,60.0,54.0,Coffee,-1,True,1,0.02265469056480615,6.0
+F,2026-12-18,upcoming,Christian Heritage,Mt. Bethel Christian,0,True,20.5387,13.5347,0.9354,61,40,Christian Heritage,0.9354,20.5387,2026-12-17,71.0,45.0,Christian Heritage,0,True,1,0.06678103369035121,26.0
+F,2026-12-18,upcoming,Chestatee,Lambert,-1,False,1.7092,13.5996,0.55,48,46,Chestatee,0.55,1.7092,2026-12-17,59.0,51.0,Chestatee,-1,True,1,0.5978370007556204,8.0
+F,2026-12-18,upcoming,Cherokee,Dalton,1,False,1.759,13.4199,0.5521,58,57,Cherokee,0.5521,1.759,2026-12-17,49.0,56.0,Dalton,1,False,0,0.8031852857688827,-7.0
+F,2026-12-18,upcoming,Brunswick,Camden County,-1,False,1.2979,13.5357,0.5382,46,45,Brunswick,0.5382,1.2979,2026-12-17,54.0,51.0,Brunswick,-1,True,1,0.6195250406893316,3.0
+F,2026-12-18,upcoming,Cedar Shoals,Jackson County,1,False,5.0835,13.7639,0.6441,48,43,Cedar Shoals,0.6441,5.0835,2026-12-17,44.0,33.0,Cedar Shoals,1,True,1,0.439901285429292,11.0
+F,2026-12-18,upcoming,Marion County,Taylor County,1,False,-19.3602,14.2963,0.0878,28,47,Taylor County,0.9122,19.3602,2026-12-17,41.0,62.0,Taylor County,1,True,0,0.09189601470453698,-21.0
+F,2026-12-18,upcoming,Richmond Hill,Ware County,1,False,-8.2455,13.6944,0.2736,40,48,Ware County,0.7264,8.2455,2026-12-17,42.0,35.0,Richmond Hill,1,False,1,1.2960880932337415,7.0
+F,2026-12-18,upcoming,Perry,Veterans,-1,False,-25.9872,13.4697,0.0268,39,65,Veterans,0.9732,25.9872,2026-12-17,39.0,78.0,Veterans,-1,True,0,0.02716566807276955,-39.0
+F,2026-12-18,upcoming,Pataula Charter,Stewart County,1,False,-10.5245,14.1778,0.2289,33,43,Stewart County,0.7711,10.5245,2026-12-17,20.0,50.0,Stewart County,1,True,0,0.2599372121432221,-30.0
+F,2026-12-18,upcoming,Parkview,South Forsyth,0,True,-35.195,13.3866,0.0043,34,70,South Forsyth,0.9957,35.195,2026-12-17,54.0,70.0,South Forsyth,0,True,0,0.004309271588098403,-16.0
+F,2026-12-18,upcoming,North Forsyth,North Hall,1,False,-9.1751,13.6221,0.2503,53,62,North Hall,0.7497,9.1751,2026-12-17,58.0,41.0,North Forsyth,1,False,1,1.3850950805444084,17.0
+F,2026-12-18,upcoming,Newton,North Gwinnett,-1,False,27.9137,13.6623,0.9795,57,29,Newton,0.9795,27.9137,2026-12-17,51.0,21.0,Newton,-1,True,1,0.02071304159754157,30.0
+F,2026-12-18,upcoming,Montgomery County,Telfair County,-1,False,-61.5631,14.3616,0.0,12,73,Telfair County,1.0,61.5631,2026-12-17,18.0,74.0,Telfair County,-1,True,0,1.000000500029089e-06,-56.0
+F,2026-12-18,upcoming,Milton,Sequoyah,-1,False,-8.0326,13.5284,0.2763,56,64,Sequoyah,0.7237,8.0326,2026-12-17,73.0,42.0,Milton,-1,False,1,1.2862680470527663,31.0
+F,2026-12-18,upcoming,Miller County,Randolph-Clay,-1,False,11.5291,13.8321,0.7977,53,42,Miller County,0.7977,11.5291,2026-12-17,35.0,37.0,Randolph-Clay,-1,False,0,1.5980035348084372,-2.0
+F,2026-12-18,upcoming,South Paulding,Woodstock,1,False,-14.2891,13.3625,0.1425,37,51,Woodstock,0.8575,14.2891,2026-12-17,45.0,69.0,Woodstock,1,True,0,0.153734099942042,-24.0
+F,2026-12-18,upcoming,Spalding,Upson-Lee,-1,False,-5.6196,13.822,0.3422,45,51,Upson-Lee,0.6578,5.6196,2026-12-17,44.0,43.0,Spalding,-1,False,1,1.072359917524044,1.0
+F,2026-12-18,upcoming,Etowah,West Forsyth,1,False,44.7836,13.4136,0.9996,74,29,Etowah,0.9996,44.7836,2026-12-17,69.0,26.0,Etowah,1,True,1,0.00040008002133969133,43.0
+M,2026-12-18,upcoming,Cairo,Spencer,1,False,-11.9651,13.8961,0.1946,57,69,Spencer,0.8054,11.9651,2026-12-17,56.0,63.0,Spencer,1,True,0,0.21641623056478326,-7.0
+M,2026-12-18,upcoming,Brooks County,Worth County,1,False,-12.6571,12.7447,0.1603,55,68,Worth County,0.8397,12.6571,2026-12-17,69.0,72.0,Worth County,1,True,0,0.17471059379261952,-3.0
+M,2026-12-18,upcoming,Bremen,Murray County,0,True,-19.7728,13.2029,0.0671,44,64,Murray County,0.9329,19.7728,2026-12-17,63.0,67.0,Murray County,0,True,0,0.06945726501522174,-4.0
+M,2026-12-18,upcoming,Bowdon,Christian Heritage,1,False,-15.2536,14.7369,0.1503,49,64,Christian Heritage,0.8497,15.2536,2026-12-17,39.0,65.0,Christian Heritage,1,True,0,0.16287193297264138,-26.0
+M,2026-12-18,upcoming,Blessed Trinity,Galloway,1,False,31.3479,13.0369,0.9919,72,41,Blessed Trinity,0.9919,31.3479,2026-12-17,88.0,54.0,Blessed Trinity,1,True,1,0.008132983230188991,34.0
+M,2026-12-18,upcoming,Atlanta Classical,Haralson County,-1,False,-22.9253,13.8842,0.0494,41,64,Haralson County,0.9506,22.9253,2026-12-17,47.0,70.0,Haralson County,-1,True,0,0.050661914802227995,-23.0
+M,2026-12-18,upcoming,Archer,Dacula,-1,False,-18.6876,12.5968,0.069,51,70,Dacula,0.931,18.6876,2026-12-17,52.0,56.0,Dacula,-1,True,0,0.07149600170506992,-4.0
+M,2026-12-18,upcoming,Banks County,Oglethorpe County,1,False,18.2431,12.811,0.9228,73,55,Banks County,0.9228,18.2431,2026-12-17,66.0,60.0,Banks County,1,True,1,0.0803427526825385,6.0
+M,2026-12-18,upcoming,Commerce,Rabun County,-1,False,-2.3343,13.7303,0.4325,56,58,Rabun County,0.5675,2.3343,2026-12-17,63.0,39.0,Commerce,-1,False,1,0.8381729526102031,24.0
+M,2026-12-18,upcoming,Coffee,Lowndes,-1,False,4.2702,13.021,0.6285,62,57,Coffee,0.6285,4.2702,2026-12-17,66.0,62.0,Coffee,-1,True,1,0.464419250951835,4.0
+M,2026-12-18,upcoming,Coahulla Creek,Ridgeland,0,True,12.2809,12.5605,0.8359,65,53,Coahulla Creek,0.8359,12.2809,2026-12-17,60.0,45.0,Coahulla Creek,0,True,1,0.17924629027702665,15.0
+M,2026-12-18,upcoming,Cambridge,Effingham County,0,True,13.0188,13.3476,0.8353,57,44,Cambridge,0.8353,13.0188,2026-12-17,43.0,45.0,Effingham County,0,False,0,1.8036296417985427,-2.0
+M,2026-12-18,upcoming,Centennial,Creekview,0,True,-8.8295,12.8299,0.2457,51,60,Creekview,0.7543,8.8295,2026-12-17,47.0,52.0,Creekview,0,True,0,0.2819651121225519,-5.0
+M,2026-12-18,upcoming,Cedar Shoals,Jackson County,1,False,-7.7153,13.1225,0.2783,51,58,Jackson County,0.7217,7.7153,2026-12-17,58.0,51.0,Cedar Shoals,1,False,1,1.279055610450292,7.0
+M,2026-12-18,upcoming,Cartersville,Roswell,0,True,-4.7473,12.8085,0.3555,60,65,Roswell,0.6445,4.7473,2026-12-17,68.0,82.0,Roswell,0,True,0,0.4392804566028949,-14.0
+M,2026-12-18,upcoming,Cherokee,Dalton,1,False,36.7442,13.0636,0.9975,74,37,Cherokee,0.9975,36.7442,2026-12-17,68.0,45.0,Cherokee,1,True,1,0.002503130218118477,23.0
