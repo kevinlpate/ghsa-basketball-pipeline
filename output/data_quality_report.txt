@@ -1,13 +1,13 @@
-GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
+GHSA basketball data quality report  (raw fetched 2026-12-24T13:41+00:00 UTC)
 
 [girls 2024-2025] teams=430  played=5743 (state playoffs 246)  GHSA-vs-GHSA=4867  vs non-GHSA=630  neutral=804  site from explain/schedule/none = 4735/132/0  forfeits=22
 [girls 2025-2026] teams=427  played=5885 (state playoffs 242)  GHSA-vs-GHSA=4979  vs non-GHSA=664  neutral=841  site from explain/schedule/none = 4834/145/0  forfeits=66
-[girls 2026-2027] teams=426  played=1977 (state playoffs 0)  GHSA-vs-GHSA=1772  vs non-GHSA=205  neutral=281  site from explain/schedule/none = 0/1772/0  forfeits=7
+[girls 2026-2027] teams=426  played=2000 (state playoffs 0)  GHSA-vs-GHSA=1792  vs non-GHSA=208  neutral=289  site from explain/schedule/none = 0/1792/0  forfeits=7
 [boys 2024-2025] teams=436  played=6105 (state playoffs 248)  GHSA-vs-GHSA=5031  vs non-GHSA=826  neutral=929  site from explain/schedule/none = 4869/162/0  forfeits=25
 [boys 2025-2026] teams=436  played=6216 (state playoffs 248)  GHSA-vs-GHSA=5129  vs non-GHSA=839  neutral=939  site from explain/schedule/none = 4973/156/0  forfeits=31
-[boys 2026-2027] teams=434  played=2047 (state playoffs 0)  GHSA-vs-GHSA=1760  vs non-GHSA=287  neutral=296  site from explain/schedule/none = 0/1760/0  forfeits=6
+[boys 2026-2027] teams=434  played=2072 (state playoffs 0)  GHSA-vs-GHSA=1783  vs non-GHSA=289  neutral=306  site from explain/schedule/none = 0/1783/0  forfeits=6
 
-== missing_score: 526 total, 386 this season
+== missing_score: 556 total, 416 this season
    boys 2026-2027 2026-11-07 Atlanta Classical vs Washington
    boys 2026-2027 2026-11-07 Drew Charter School vs Cristo Rey
    boys 2026-2027 2026-11-10 Echols County vs Grace Christian
@@ -63,11 +63,9 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    boys 2026-2027 2026-12-11 Echols County vs Crisp Academy
    boys 2026-2027 2026-12-11 Evans vs Grovetown
    boys 2026-2027 2026-12-11 Galloway vs Kings Ridge
-   boys 2026-2027 2026-12-11 Johnson County vs Twiggs County
    boys 2026-2027 2026-12-11 Marion County vs Webster County
    boys 2026-2027 2026-12-11 Riverdale vs Washington
    boys 2026-2027 2026-12-11 Stewart County vs Terrell County
-   boys 2026-2027 2026-12-12 Callaway vs Greenville
    boys 2026-2027 2026-12-12 Carver, Columbus vs Warner Robins
    boys 2026-2027 2026-12-12 Druid Hills vs Locust Grove
    boys 2026-2027 2026-12-12 Franklin County vs Westside High School (South Carolina)
@@ -92,13 +90,11 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    boys 2026-2027 2026-12-16 Fitzgerald vs Irwin County
    boys 2026-2027 2026-12-17 Aquinas vs Westminster
    boys 2026-2027 2026-12-17 Bryan County vs Mt. Paran Christian
-   boys 2026-2027 2026-12-17 Dodge County vs Fitzgerald
    boys 2026-2027 2026-12-17 East Paulding vs North Paulding
    boys 2026-2027 2026-12-17 Locust Grove vs Perry
    boys 2026-2027 2026-12-17 Long County vs Wayne County
    boys 2026-2027 2026-12-17 Macon County vs Webster County
    boys 2026-2027 2026-12-17 New Hampstead vs Savannah Christian
-   boys 2026-2027 2026-12-17 North Cobb vs Oxford Mississippi
    boys 2026-2027 2026-12-18 Adairsville vs Cass
    boys 2026-2027 2026-12-18 Alcovy vs Dunwoody
    boys 2026-2027 2026-12-18 Alpharetta vs Riverside
@@ -109,9 +105,7 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    boys 2026-2027 2026-12-18 Berrien vs Lanier County
    boys 2026-2027 2026-12-18 Brantley County vs Tattnall County
    boys 2026-2027 2026-12-18 Bryan County vs Treutlen
-   boys 2026-2027 2026-12-18 Buford vs South Forsyth
    boys 2026-2027 2026-12-18 Callaway vs Jackson
-   boys 2026-2027 2026-12-18 Carrollton vs Marist
    boys 2026-2027 2026-12-18 Carver, Atlanta vs Kendrick
    boys 2026-2027 2026-12-18 Carver, Columbus vs Grovetown
    boys 2026-2027 2026-12-18 Carver, Columbus vs TBA
@@ -119,14 +113,11 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    boys 2026-2027 2026-12-18 Chamblee vs Heritage, Conyers
    boys 2026-2027 2026-12-18 Chestatee vs Elite Scholars Academy
    boys 2026-2027 2026-12-18 Clarkston vs Salem
-   boys 2026-2027 2026-12-18 Claxton vs Johnson County
-   boys 2026-2027 2026-12-18 Collins Hill vs Valdosta
    boys 2026-2027 2026-12-18 Cross Keys vs Heritage Prep
    boys 2026-2027 2026-12-18 Dade County vs North Sand Mountain (AL)
    boys 2026-2027 2026-12-18 Darlington vs Rockmart
    boys 2026-2027 2026-12-18 Eagles Landing vs Northside, Warner Robins
    boys 2026-2027 2026-12-18 East Jackson vs Episcopal School of Jacksonville
-   boys 2026-2027 2026-12-18 Fitzgerald vs Wilcox County
    boys 2026-2027 2026-12-18 Glenn Hills vs Putnam County
    boys 2026-2027 2026-12-18 Groves vs Woodville-Tompkins
    boys 2026-2027 2026-12-18 Hapeville vs Arlington Christian Academy
@@ -158,6 +149,15 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    boys 2026-2027 2026-12-19 Carver, Columbus vs Northside, Warner Robins
    boys 2026-2027 2026-12-19 Cass vs Fannin County
    boys 2026-2027 2026-12-19 Central Gwinnett vs Kings Ridge
+   boys 2026-2027 2026-12-19 Central, Carroll vs East Paulding
+   boys 2026-2027 2026-12-19 Central, Talbotton vs Jordan
+   boys 2026-2027 2026-12-19 Charlton County vs Hilliard Middle High School
+   boys 2026-2027 2026-12-19 Clarkston vs M. L. King
+   boys 2026-2027 2026-12-19 Eagles Landing vs Grovetown
+   boys 2026-2027 2026-12-19 Eagles Landing vs River Ridge
+   boys 2026-2027 2026-12-19 East Jackson vs Savannah Christian
+   boys 2026-2027 2026-12-19 Forest Park vs Groves
+   boys 2026-2027 2026-12-19 Franklin County vs Crescent (South Carolina)
 == one_sided: 18 total, 5 this season
    boys 2026-2027 2026-12-17 Aquinas vs Westminster (only on Aquinas's page)
    boys 2026-2027 2027-01-29 Aquinas vs Westminster (only on Aquinas's page)
@@ -173,7 +173,6 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    girls 2024-2025 2024-12-07 Stewart County vs 'Baker County' (GHSA game, name not on score page)
    girls 2024-2025 2025-01-18 Stewart County vs 'Baker County' (GHSA game, name not on score page)
 == placeholder_opponent: 250 total, 17 this season
-   boys 2026-2027 2026-12-22 Jonesboro vs 'TBD' 71.0-51.0 (no real opponent name; not rated)
    boys 2026-2027 2026-11-20 Oconee County vs 'Covenant Christian Showcase' 81.0-42.0 (no real opponent name; not rated)
    boys 2026-2027 2026-11-19 Georgia-Cumberland Academy vs 'TBD' 48.0-21.0 (no real opponent name; not rated)
    boys 2026-2027 2026-11-19 Georgia-Cumberland Academy vs 'TBD' 31.0-62.0 (no real opponent name; not rated)
@@ -189,6 +188,7 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    girls 2026-2027 2026-11-20 Georgia-Cumberland Academy vs 'TBD' 30.0-14.0 (no real opponent name; not rated)
    girls 2026-2027 2026-11-21 Georgia-Cumberland Academy vs 'TBD' 37.0-46.0 (no real opponent name; not rated)
    girls 2026-2027 2026-12-21 Athens Academy vs 'Cherokee Invitational Tournament - Thompson HS, AL' 38.0-53.0 (no real opponent name; not rated)
+   girls 2026-2027 2026-12-22 Athens Academy vs 'Cherokee Invitational Tournament - Choctaw Central High School (MS)' 55.0-67.0 (no real opponent name; not rated)
    girls 2026-2027 2026-12-19 Fellowship Christian vs 'Christmas Tournament Day 2 - Dominion Christian' 59.0-30.0 (no real opponent name; not rated)
 == self_game: 2 total, 0 this season
    boys 2024-2025 2024-12-21 South Paulding listed as playing itself (63.0-58.0) - dropped
@@ -200,9 +200,8 @@ GHSA basketball data quality report  (raw fetched 2026-12-23T13:41+00:00 UTC)
    girls 2024-2025 2025-01-11 Douglass, Atlanta 0-0 Northgate (basketball can't tie; not rated)
 == implausible_score: 6 total, 1 this season
    girls 2026-2027 2026-12-18 Lovejoy 0-15 Morrow
-== same_day_repeat: 74 total, 5 this season
+== same_day_repeat: 73 total, 4 this season
    boys 2026-2027 2026-12-19 Lovett vs Starrs Mill: 4 lines, paired in order
-   boys 2026-2027 2026-12-21 Lowndes vs Newton: 4 lines, paired in order
    girls 2026-2027 2026-11-20 Salem vs Stone Mountain: 4 lines, paired in order
    girls 2026-2027 2026-12-01 Alcovy vs Decatur: 4 lines, paired in order
    girls 2026-2027 2026-12-18 Islands vs New Hampstead: 4 lines, paired in order
